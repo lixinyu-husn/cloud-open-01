@@ -1,0 +1,28 @@
+{
+  "id": "qqgrp-oss-A-20261226",
+  "status": "ok",
+  "started_at": "2026-12-26T02:38:15+00:00",
+  "finished_at": "2026-12-26T02:38:26+00:00",
+  "duration_sec": 10.98,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "entry",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "oss_probe_A.json",
+      "bytes": 37299
+    },
+    {
+      "path": "oss_probe_A.py",
+      "bytes": 5923
+    }
+  ],
+  "stdout_tail": "PROBING x86begin-c/yunqiao-qq\nPROBING dengyie/web-qq\nPROBING hlwtl/qqgj\nPROBING hlwtl/ubiquitous-couscous\nDONE 4 -> /home/runner/work/cloud-open-01/cloud-open-01/results/qqgrp-oss-A-20261226/oss_probe_A.json\n",
+  "exit_code": 0
+}

@@ -1,0 +1,527 @@
+[
+  {
+    "repo": "x86begin-c/yunqiao-qq",
+    "claim": "个人QQ批量申请入群+逐群回答问题",
+    "url": "https://github.com/x86begin-c/yunqiao-qq",
+    "started": "2026-12-26T02:38:15Z",
+    "github": {
+      "full_name": "x86begin-c/caibao-qq",
+      "description": "QQ CRM & AI | AI 会员订阅与充值 https://www.aizc.club/",
+      "stargazers_count": 4,
+      "pushed_at": "2026-12-21T03:00:24Z",
+      "archived": false,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "default_branch": "main",
+      "language": "Python",
+      "spdx": "MIT"
+    },
+    "clone_rc": 0,
+    "clone_log": "99)\nUpdating files:  83% (249/299)\nUpdating files:  84% (252/299)\nUpdating files:  85% (255/299)\nUpdating files:  86% (258/299)\nUpdating files:  87% (261/299)\nUpdating files:  88% (264/299)\nUpdating files:  89% (267/299)\nUpdating files:  90% (270/299)\nUpdating files:  91% (273/299)\nUpdating files:  92% (276/299)\nUpdating files:  93% (279/299)\nUpdating files:  94% (282/299)\nUpdating files:  95% (285/299)\nUpdating files:  96% (288/299)\nUpdating files:  97% (291/299)\nUpdating files:  98% (294/299)\nUpdating files:  99% (297/299)\nUpdating files: 100% (299/299)\nUpdating files: 100% (299/299), done.\n",
+    "file_count": 299,
+    "files_sample": [
+      ".dockerignore",
+      ".env.example",
+      ".gitattributes",
+      ".gitignore",
+      ".prettierrc.json",
+      "CONTRIBUTING.md",
+      "Dockerfile",
+      "LICENSE",
+      "README.md",
+      "SECURITY.md",
+      "app/__init__.py",
+      "app/applications.py",
+      "app/auth.py",
+      "app/compat.py",
+      "app/conversations.py",
+      "app/core.py",
+      "app/db.py",
+      "app/delivery.py",
+      "app/events.py",
+      "app/friend_cooldown.py",
+      "app/friend_tasks.py",
+      "app/group_batches.py",
+      "app/group_channel.py",
+      "app/group_chats.py",
+      "app/group_import.py",
+      "app/hosted.py",
+      "app/icalingua.py",
+      "app/integrations.py",
+      "app/jobs.py",
+      "app/main.py",
+      "app/maintenance.py",
+      "app/management.py",
+      "app/napcat.py",
+      "app/napcat_client.py",
+      "app/napcat_friends.py",
+      "app/onebot.py",
+      "app/outreach.py",
+      "app/people.py",
+      "app/schemas.py",
+      "app/submission.py",
+      "app/wechat.py",
+      "app/wechat_link.py",
+      "app/wechat_tasks.py",
+      "bridge/package-lock.json",
+      "bridge/package.json",
+      "bridge/protocol.cjs",
+      "bridge/test/adapter.test.cjs",
+      "bridge/test/napcat-friends.test.cjs",
+      "bridge/test/napcat-groups.test.cjs",
+      "bridge/test/windows-login.test.cjs",
+      "bridge/windows-login.cjs",
+      "bridge/worker.cjs",
+      "compose.postgres.yaml",
+      "compose.qq.yaml",
+      "compose.yaml",
+      "docs/NapCat-LICENSE.txt",
+      "docs/Node-LICENSE.txt",
+      "docs/THIRD-PARTY-NOTICES.txt",
+      "docs/architecture.md",
+      "docs/deployment.md",
+      "docs/devices.md",
+      "docs/guide.md",
+      "docs/icalingua.md",
+      "docs/images/account-usage.png",
+      "docs/images/aizc-membership.png",
+      "docs/images/caibao-share.png",
+      "docs/images/calendar.png",
+      "docs/images/flow.png",
+      "docs/images/group-result.png",
+      "docs/images/group-review.png",
+      "docs/images/ica-friends.png",
+      "docs/images/ica-groups.png",
+      "docs/images/ica-password-form.png",
+      "docs/images/ica-password-option.png",
+      "docs/images/inbox.png",
+      "docs/images/inspector.png",
+      "docs/images/mobile.png",
+      "docs/images/organize.png",
+      "docs/images/overview-dark.png",
+      "docs/images/overview.png"
+    ],
+    "readme": "README.md",
+    "readme_head": "<p align=\"center\">\n  <img src=\"web/public/mark.svg\" width=\"56\" height=\"56\" alt=\"财宝\">\n</p>\n\n<h1 align=\"center\">财宝 QQ 机器人</h1>\n\n<p align=\"center\">\n  <strong>个人 QQ 双协议扫码 · 微信工作台 · 账号分类 · 跨账号导入群聊 · 定时群发 · AI 客服</strong>\n</p>\n\n[![AI 会员开通与充值 · www.aizc.club · 查看套餐](docs/images/aizc-membership.png)](https://www.aizc.club/products?utm_source=github&utm_medium=readme&utm_campaign=caibao)\n\n> **[www.aizc.club](https://www.aizc.club/)** · **[AI 会员充值入口](https://www.aizc.club/products?utm_source=github&utm_medium=readme&utm_campaign=caibao)**<br>\n> [ChatGPT Plus 充值](https://www.aizc.club/products/chatgpt-plus-cdk?utm_source=github&utm_medium=readme&utm_campaign=caibao) · [Claude Pro 订阅](https://www.aizc.club/products/claude-pro?utm_source=github&utm_medium=readme&utm_campaign=caibao) · [Gemini 充值](https://www.aizc.club/categories/gemini-direct?utm_source=github&utm_medium=readme&utm_campaign=caibao) · [Codex 点数](https://www.aizc.club/categories/codex-direct?utm_source=github&utm_medium=readme&utm_campaign=caibao)<br>\n> 财宝开源免费。会员服务由维护方提供，按需选购。模型 API 单独计费。\n\n<p align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/x86begin-c/caibao-qq/downloads/v1.8.19/caibao-1.8.19-windows-x64.zip\"><strong>Windows x64 下载</strong></a> · <a href=\"https://raw.githubusercontent.com/x86begin-c/caibao-qq/downloads/v1.8.19/caibao-1.8.19.zip\"><strong>通用 / 服务器版下载</strong></a> · <a href=\"#windows-使用方法\">Windows 使用方法</a> · <a href=\"#linux-使用方法\">Linux 使用方法</a> · <a href=\"#服务器配置\">最低与推荐配置</a> · <a href=\"#功能清单\">功能清单</a> · <a href=\"docs/guide.md\">操作手册</a> · <a href=\"docs/images/caibao-share.png\">功能海报</a>\n</p>\n\n**1.8.19　接入 Windows 微信助手，支持账号分类和跨账号导入群聊**　[已有财宝一键升级](docs/server-qq.md#现有财宝一键升级) · [升级与回滚脚本](scripts/server_qq.py) · [QQ 反馈群](https://qm.qq.com/q/ZAW9BD8Ewi)\n\n**[微信工作台](docs/wechat.md)**　在财宝创建微信工作区，双击 Windows 完整包中的「启动微信助手.cmd」，用一次性配对信息连接。微信登录在电脑端完成。基于 pywechat 的 pyweixin 模块，支持按需同步好友与群、跟进、会话预览、好友申请、纯文字消息与定时队列。实际操作需电脑核对，受微信版本和桌面控件支持情况影响。建群选人、入群邀请和扫码由本人在微信完成。无需上传登录文件。\n\n**[账号分类与跨账号导入群聊](docs/guide.md#账号分类和跨账号导入群聊)**　选择一个来源和多个目标，筛选并预览可导入项。QQ 按群号逐个目标查重，在申请中心登记待提交记录。微信按可见群名生成手工清单。两端可共用纯文字模板、通用知识库和财宝会话偏好功能，账号授权独立管理。\n\n**群友等级查询返回 1200**　托管 NapCat 核对单个群成员等级失败时，先核对原 QQ 身份和在线状态。验证通过后只跳过该成员，不会放宽等级要求。连续 3 人遇到相同查询失败会暂停剩余名单，可点「只检查资料」核对下一人。检查不会启动任务，确认后点「继续任务」才会恢复。旧版提示资料查询异常时，点「只检查资料」不会发送申请。检查通过后再确认「恢复等级核验」，原 170 计数仍然保留。[处理说明](docs/guide.md#核对群成员等级时返回-1200)\n\n**QQ 返回 170 时怎么办**　在托管 NapCat 的批量确认窗口选择「等待 2 小时」或「自动取消」。默认前两次各等待 2 小时，由原 QQ 从下一人继续。同一任务累计第 3 次暂停，必须手动重试剩余名单。已拒绝的申请不会重发。[查看倒计时与恢复步骤](docs/guide.md#收到-qq-返回码-170)\n\n**群内添加好友**　在群成员中选择「批量选择」，可排除群主和管理员、设置最低 QQ 等级，名单未返回等级时可点「补查等级」，再跨页全选所有符合条件的可申请成员。核对名单后选择立即、固定间隔或随机间隔，确认后可在「申请中心 → 添加好友 → 添加任务」查看和暂停。好友答题只跳过该联系人，可在「待答题」中处理。[操作说明](docs/guide.md#添加任务与待答题)\n\n在 **申请中心 → 添加好友 → 按 QQ 号搜索** 输入完整号码，无需同群。也可以从群内选择成员。想批量添加好友可选择 **Icalingua++ 登录**。通过本版 Linux 升级工具托管的 **NapCat** 也支持在网页发起单条或批量申请。点 **继续提交** 或勾选已有的待提交记录，核对账号和验证消息后确认。查看[操作步骤](docs/guide.md#按-qq-号添加好友)。\n\n服务器上的个人 QQ 由独立容器运行。首次预检后轻量待命。管理员点击「扫码登录个人 QQ」后自动启动客户端并配对，只需在手机 QQ 确认。升级前检查内存、数据卷和真实登录码，失败时保留原服务。适用于 Linux",
+    "readme_join_hits": [
+      "**群内添加好友**　在群成员中选择「批量选择」，可排除群主和管理员、设置最低 QQ 等级，名单未返回等级时可点「补查等级」，再跨页全选所有符合条件的可申请成员。核对名单后选择立即、固定间隔或随机间隔，确认后可在「申请中心 → 添加好友 → 添加任务」查看和暂停。好友答题只跳过该联系人，可在「待答题」中处理。[操作说明](docs/guide.md#添加任务与待答题)",
+      "**个人 QQ 批量申请入群**　新版 Linux 和 Windows 托管账号可直接检查群名和入群问题，在财宝里确认一次。后台逐群提交，手机离开页面后仍会继续。需答题或明确失败的群可从「待手工处理」逐条核对。仅在收到本人入群通知或群名单核验后显示已入群。[查看操作步骤与限制](docs/guide.md#批量申请加群)",
+      "- **Icalingua++**　个人 QQ 号首次填写一次，手机扫码，无需密码、令牌或另装 NapCat。群成员可按筛选结果跨页全选，批量导入群号或按号查找每次最多 **100 项**。支持验证语替换和预检去重。确认后逐条提交，收到通知或同步名单后核验。上游对加群接口有风控提示，扫码和申请结果以 QQ 实际反馈为准。",
+      "- **批量申请加群**　粘贴群号或导入 UTF-8 单列 CSV、TXT。也可从旧名单勾选待提交项。Windows 托管 QQ 支持查看群名、逐群回答问题、跳过已加入、禁止加入和满员的群。",
+      "- [群友申请确认](docs/images/ica-friends.png) · [手机核对群号和入群问题](docs/images/group-review.png) · [逐群查看结果](docs/images/group-result.png) · [接入手册与接口依据](docs/icalingua.md)",
+      "- 按当前 QQ 汇总待审好友、入群邀请、待提交与验证、未读消息。快捷入口直达批量加好友、批量加群、群发通知和自动规则。"
+    ],
+    "manifests": [
+      "requirements.txt",
+      "compose.yaml",
+      "pyproject.toml",
+      "bridge/package.json",
+      "web/package.json"
+    ],
+    "manifest_requirements.txt": "fastapi==0.168.2\nstarlette==1.11.1\nuvicorn[standard]==0.58.0\nSQLAlchemy==2.0.59\nAPScheduler==3.11.3\ncryptography==51.0.1\nargon2-cffi==25.1.0\nhttpx==0.28.1\ntzdata==2026.6\npydantic==2.14.4\nwebsockets==17.4\nanyio==4.16.0\n",
+    "manifest_compose.yaml": "name: caibao\nservices:\n  console:\n    image: caibao-console:local\n    build:\n      context: .\n    restart: unless-stopped\n    init: true\n    ports:\n      - \"${BIND_HOST:-127.0.0.1}:${PORT:-3000}:3000\"\n    volumes:\n      - console_data:/app/data\n    environment:\n      DATA_DIR: /app/data\n      SECURE_COOKIE: \"${SECURE_COOKIE:-0}\"\n      PUBLIC_ORIGIN: \"${PUBLIC_ORIGIN:-}\"\n      TRUSTED_OUTBOUND_HOSTS: \"${TRUSTED_OUTBOUND_HOSTS:-}\"\n      CAIBAO_KEY: \"${CAIBAO_KEY:-}\"\n      # Only forward a previous installation's key if supplied.\n      YUNQIAO_KEY:\n      NAPCAT_WEBUI_URLS: \"${NAPCAT_WEBUI_URLS:-http://host.docker.internal:6099}\"\n      NAPCAT_WEBUI_TOKEN: \"${NAPCAT_WEBUI_TOKEN:-}\"\n      NAPCAT_REVERSE_URL: \"${NAPCAT_REVERSE_URL:-ws://127.0.0.1:${PORT:-3000}}\"\n    extra_hosts:\n      - \"host.docker.internal:host-gateway\"\n    read_only: true\n    tmpfs:\n      - /tmp:rw,noexec,nosuid,size=64m\n    cap_drop: [ALL]\n    security_opt:\n      - no-new-privileges:true\n    stop_grace_period: 40s\n    logging:\n      options:\n        max-size: \"10m\"\n        max-file: \"3\"\nvolumes:\n  console_data:\n",
+    "manifest_pyproject.toml": "[tool.ruff]\ntarget-version = \"py311\"\nline-length = 100\n\n[tool.ruff.lint]\nselect = [\"E4\",\"E7\",\"E9\",\"F\",\"I\",\"UP\",\"B\"]\nignore = [\"B008\"]\n\n[tool.ruff.lint.per-file-ignores]\n\"tests/conftest.py\" = [\"E402\"]\n\n[tool.pytest.ini_options]\ntestpaths = [\"tests\"]\nasyncio_mode = \"auto\"\nasyncio_default_fixture_loop_scope = \"function\"\nfilterwarnings = [\"ignore:Using .httpx. with .starlette.testclient. is deprecated:Warning\"]\n",
+    "manifest_bridge_package.json": "{\n  \"name\": \"caibao-icalingua\",\n  \"version\": \"1.8.19\",\n  \"private\": true,\n  \"description\": \"Private stdio transport for the Icalingua++ OICQ client\",\n  \"type\": \"commonjs\",\n  \"engines\": {\n    \"node\": \">=22.12.0\"\n  },\n  \"scripts\": {\n    \"test\": \"node --test test/*.test.cjs\"\n  },\n  \"dependencies\": {\n    \"oicq-icalingua-plus-plus\": \"1.26.34\",\n    \"pngjs\": \"6.0.0\",\n    \"qrcode-terminal\": \"0.12.0\"\n  },\n  \"overrides\": {\n    \"oicq-icalingua-plus-plus\": {\n      \"axios\": \"1.22.0\",\n      \"probe-image-size\": \"7.5.0\",\n      \"ws\": \"7.5.16\"\n    }\n  }\n}\n",
+    "scanned_text_files": 260,
+    "keyword_hits": {
+      "README.md": [
+        "入群问题",
+        "加群",
+        "批量",
+        "答题"
+      ],
+      "bridge/protocol.cjs": [
+        "set_group_add_request"
+      ],
+      "app/jobs.py": [
+        "answer"
+      ],
+      "app/people.py": [
+        "join_group",
+        "set_group_add_request",
+        "批量"
+      ],
+      "app/wechat_tasks.py": [
+        "加群"
+      ],
+      "app/outreach.py": [
+        "join_group"
+      ],
+      "app/group_batches.py": [
+        "answer",
+        "join_group",
+        "入群问题"
+      ],
+      "app/events.py": [
+        "answer"
+      ],
+      "app/db.py": [
+        "join_group"
+      ],
+      "app/submission.py": [
+        "join_group"
+      ],
+      "app/integrations.py": [
+        "answer"
+      ],
+      "app/schemas.py": [
+        "join_group",
+        "加群"
+      ],
+      "app/group_import.py": [
+        "join_group",
+        "加群"
+      ],
+      "app/onebot.py": [
+        "set_group_add_request"
+      ],
+      "app/applications.py": [
+        "answer",
+        "join_group",
+        "加群"
+      ],
+      "app/napcat_friends.py": [
+        "验证问题"
+      ],
+      "tests/test_friend_levels.py": [
+        "answer"
+      ],
+      "tests/test_friend_tasks.py": [
+        "answer"
+      ],
+      "tests/test_wechat_desktop.py": [
+        "answer"
+      ],
+      "tests/test_directory.py": [
+        "批量"
+      ],
+      "tests/test_group_import.py": [
+        "join_group"
+      ],
+      "tests/napcat-group-peer.cjs": [
+        "joinGroup",
+        "searchGroup"
+      ],
+      "tests/test_napcat_friends.py": [
+        "answer"
+      ],
+      "tests/test_friend_cooldown.py": [
+        "answer"
+      ],
+      "tests/test_applications.py": [
+        "join_group",
+        "set_group_add_request"
+      ],
+      "tests/test_onebot.py": [
+        "set_group_add_request"
+      ],
+      "tests/test_icalingua.py": [
+        "join_group"
+      ],
+      "tests/test_group_batches.py": [
+        "answer",
+        "join_group"
+      ],
+      "scripts/ui_fixture.py": [
+        "set_group_add_request"
+      ],
+      "scripts/hosted-test.mjs": [
+        "answer",
+        "加群",
+        "批量"
+      ],
+      "scripts/browser-test.mjs": [
+        "加群"
+      ],
+      "scripts/appearance-test.mjs": [
+        "加群"
+      ],
+      "scripts/windows-groups.mjs": [
+        "joinGroup",
+        "searchGroup"
+      ],
+      "scripts/friend-actions-test.mjs": [
+        "批量"
+      ],
+      "scripts/requests-test.mjs": [
+        "join_group",
+        "加群",
+        "批量"
+      ],
+      "scripts/napcat-groups.mjs": [
+        "answer",
+        "joinGroup",
+        "searchGroup"
+      ],
+      "scripts/group-import-test.mjs": [
+        "加群"
+      ],
+      "scripts/windows_desktop.py": [
+        "answer"
+      ],
+      "scripts/icalingua-test.mjs": [
+        "入群问题",
+        "加群",
+        "批量"
+      ],
+      "scripts/workbench-test.mjs": [
+        "加群",
+        "批量"
+      ]
+    },
+    "keyword_file_total": 77,
+    "trials": {
+      "pip_install_dry": {
+        "rc": 0,
+        "out": "env>=0.13 (from uvicorn[standard]==0.58.0->-r requirements.txt (line 3))\n  Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)\nCollecting pyyaml>=5.1 (from uvicorn[standard]==0.58.0->-r requirements.txt (line 3))\n  Downloading pyyaml-6.0.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)\nCollecting uvloop>=0.15.1 (from uvicorn[standard]==0.58.0->-r requirements.txt (line 3))\n  Downloading uvloop-0.24.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (4.9 kB)\nCollecting watchfiles>=0.20 (from uvicorn[standard]==0.58.0->-r requirements.txt (line 3))\n  Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)\nCollecting pycparser (from cffi>=2.0.0->cryptography==51.0.1->-r requirements.txt (line 6))\n  Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)\nWould install APScheduler-3.11.3 PyYAML-6.0.5 SQLAlchemy-2.0.59 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 argon2-cffi-25.1.0 argon2-cffi-bindings-26.2.0 certifi-2026.11.20 cffi-2.1.1 click-8.5.1 cryptography-51.0.1 fastapi-0.168.2 greenlet-3.5.6 h11-0.16.0 httpcore-1.0.9 httptools-0.9.0 httpx-0.28.1 idna-3.22 opentelemetry-api-1.46.2 pycparser-3.12 pydantic-2.14.4 pydantic_core-2.50.5 python-dotenv-1.2.4 starlette-1.11.1 typing-inspection-0.4.5 typing_extensions-4.16.0 tzdata-2026.6 tzlocal-5.4.5 uvicorn-0.58.0 uvloop-0.24.0 watchfiles-1.3.0 websockets-17.4\n"
+      },
+      "python_compile_all": {
+        "rc": 0,
+        "out": ""
+      }
+    },
+    "status": "cloned_and_probed"
+  },
+  {
+    "repo": "dengyie/web-qq",
+    "claim": "NapCat插件 napcat-plugin-joiner 搜群+加群申请",
+    "url": "https://github.com/dengyie/web-qq",
+    "started": "2026-12-26T02:38:21Z",
+    "github": {
+      "full_name": "dengyie/web-qq",
+      "description": "Headless QQ console and bot plugin for NapCat with automated regression tests.",
+      "stargazers_count": 0,
+      "pushed_at": "2026-12-10T16:17:15Z",
+      "archived": false,
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit",
+        "node_id": "MDc6TGljZW5zZTEz"
+      },
+      "default_branch": "main",
+      "language": "JavaScript",
+      "spdx": "MIT"
+    },
+    "clone_rc": 0,
+    "clone_log": "\n[stderr]\nCloning into '/tmp/qqgrp_probe_A/web-qq'...\n",
+    "file_count": 36,
+    "files_sample": [
+      ".env.example",
+      ".gitignore",
+      "LICENSE",
+      "README.md",
+      "README.zh-CN.md",
+      "compose.mesh.yml",
+      "compose.yml",
+      "docs/visuals/architecture.svg",
+      "docs/visuals/findings.svg",
+      "docs/visuals/overview.svg",
+      "docs/visuals/preview.html",
+      "docs/webqq-review-visuals.zip",
+      "login-status.py",
+      "napcat/plugins/napcat-plugin-joiner/index.mjs",
+      "napcat/plugins/napcat-plugin-joiner/package.json",
+      "napcat/plugins/napcat-plugin-joiner/page.html",
+      "ops/cloudflared-tunnel-watchdog.sh",
+      "package.json",
+      "patch-whitelist.sh",
+      "relogin-watch.py",
+      "relogin.py",
+      "show-qr.sh",
+      "sk-invite-accept.py",
+      "systemd/cloudflared-watchdog.service",
+      "systemd/cloudflared-watchdog.timer",
+      "systemd/qq-relogin-watch.service",
+      "tests/README.md",
+      "tests/mock.test.mjs",
+      "tests/online-iter.py",
+      "tests/online-smoke.sh",
+      "tests/port-check.mjs",
+      "tests/queue-check.mjs",
+      "tests/race-check.mjs",
+      "tests/relogin-check.py",
+      "tests/run-all.mjs",
+      "tests/timeout-check.mjs"
+    ],
+    "readme": "README.md",
+    "readme_head": "<!-- markdownlint-disable-file MD033 MD045 -->\n<div align=\"center\">\n\n# WebQQ\n\n**High-Availability Headless QQ Community Operations Console & Self-Healing NapCat Plugin Runtime**\n\n[![License](https://img.shields.io/badge/license-MIT-green.svg?style=flat-square)](LICENSE)\n[![Version](https://img.shields.io/badge/version-v1.6.5-blue.svg?style=flat-square)](package.json)\n[![Node.js](https://img.shields.io/badge/Node.js-20+-339933.svg?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)\n[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED.svg?style=flat-square&logo=docker&logoColor=white)](compose.yml)\n[![Protocol](https://img.shields.io/badge/Protocol-OneBot_v11-orange.svg?style=flat-square)](https://11.onebot.dev/)\n[![Tests](https://img.shields.io/badge/tests-48%20passed-brightgreen.svg?style=flat-square)]()\n\n[English](./README.md) · [简体中文](./README.zh-CN.md) · [Core Features](#core-features) · [Architecture](#system-architecture) · [Quick Start](#quick-start) · [High Availability](#high-availability--self-healing) · [Configuration](#configuration-reference)\n\n<br>\n\n<p align=\"center\">\n  <b>Terminates frequent account bans, session deadlocks, and cumbersome manual verification for headless QQ community operations.</b><br>\n  Engineered on NapCat and OneBot v11 with bounded kernel queues, zombie slot reclamation, atomic credential rotation, and multi-tier watchdog automation.<br>\n  Delivers web-based group searches, de-duplicated join requests, generational caching, sliding-window anti-brute-force defense, and HA8 Cloudflare tunnel self-healing.\n</p>\n\n</div>\n\n---\n\n## Motivation & Architecture Comparison\n\nHeadless QQ operations and automated bots regularly suffer from sudden session dropouts, risk control lockouts, unbuffered concurrency deadlocks that trigger cascading crashes, and a lack of clean management interfaces. WebQQ resolves these bottlenecks with an enterprise-grade operational runtime:\n\n| Evaluation Dimension | WebQQ Operations Platform | Traditional QQ Bot Plugins | Commercial Closed-Source Suite |\n| :--- | :--- | :--- | :--- |\n| **Architecture & Bloat** | Pure self-contained plugin + Docker compose, zero third-party dependencies | Monolithic framework with fragile external library bindings | Proprietary closed-source binaries collecting telemetry data |\n| **Kernel Crash Guard** | Bounded queues + per-call timeouts + automated zombie slot reclamation | Unbounded concurrency collapsing the underlying protocol stack | Simple rate-limiting; freezes require full manual restarts |\n| **Re-login Discipline** | 10s health telemetry + 30m exponential backoff; aborts on captcha/new device | Blind tight loops that rapidly trigger permanent account bans | Relies on external SMS OTP bridges with privacy risks |\n| **Web Auth & Hygiene** | Seamless token-to-HttpOnly cookie exchange + CSRF origin validation + 429 lock | Plaintext tokens exposed in query strings and browser history | Weak basic passwords lacking brute-force throt",
+    "readme_join_hits": [
+      "Delivers web-based group searches, de-duplicated join requests, generational caching, sliding-window anti-brute-force defense, and HA8 Cloudflare tunnel self-healing.",
+      "| **Single-Page Console** | Unified web community dashboard | Search group IDs, preview and submit join requests (`dryRun` supported), quit groups, view group registries, and dispatch templated messag",
+      "│   ├─ Minimalist SPA Dashboard (Search · Join · Leave · Send Message)   │",
+      "│                 WebQQ Core Plugin (napcat-plugin-joiner)               │",
+      "cat napcat/plugins/napcat-plugin-joiner/token",
+      "| `JOINER_ALLOW_HOSTS` | Permitted hostnames in addition to same-origin (comma-separated) | `qq.example.com` |",
+      "| `JOINER_TRUSTED_PROXIES` | Upstream proxy IPs authorized to forward `X-Forwarded-For` / `CF-Connecting-IP` | `127.0.0.1,::1` |",
+      "| `JOINER_KERNEL_MAX` | Maximum concurrent calls to the underlying NTQQ kernel | `2` |",
+      "| `JOINER_KERNEL_QUEUE_MAX` | Queue capacity for waiting kernel calls (overflow returns 503) | `8` |",
+      "| `JOINER_KERNEL_WAIT_MS` | Maximum duration a call may wait in the queue (ms) | `10000` |",
+      "| `JOINER_KERNEL_TIMEOUT_MS`| Individual kernel execution timeout (ms, 0 defaults to 15s/20s) | `0` |",
+      "| `JOINER_KERNEL_ZOMBIE_MS` | Threshold to declare a stuck call as zombie and reclaim slot (ms) | `0` (computed) |",
+      "| `JOINER_AUTH_FAIL_WINDOW_MS`| Sliding window for tracking failed authentication attempts (ms) | `600000` |",
+      "2. **Race Condition Forensics** (`race-check.mjs`): Verifies concurrent join clicks de-duplicate into a single upstream submission;"
+    ],
+    "manifests": [
+      "package.json",
+      "napcat/plugins/napcat-plugin-joiner/package.json"
+    ],
+    "manifest_package.json": "{\n  \"name\": \"webqq\",\n  \"version\": \"1.6.5\",\n  \"private\": true,\n  \"description\": \"NapCat OneBot v11 自研加群/搜群插件与运维脚本\",\n  \"type\": \"module\",\n  \"scripts\": {\n    \"test\": \"node tests/run-all.mjs\"\n  },\n  \"license\": \"MIT\"\n}\n",
+    "manifest_napcat_plugins_napcat-plugin-joiner_package.json": "{\n  \"name\": \"napcat-plugin-joiner\",\n  \"plugin\": \"QQ 群操作台\",\n  \"version\": \"1.6.5\",\n  \"type\": \"module\",\n  \"main\": \"index.mjs\",\n  \"description\": \"常驻插件：在容器内提供 QQ 群搜索 / 加群 / 退群 / 群列表 / 群内发消息 的 HTTP 页面（口令鉴权 + 有界内核队列）\",\n  \"author\": \"dengyie\"\n}\n",
+    "scanned_text_files": 35,
+    "keyword_hits": {
+      "sk-invite-accept.py": [
+        "set_group_add_request"
+      ],
+      "package.json": [
+        "加群",
+        "搜群"
+      ],
+      "README.zh-CN.md": [
+        "加群"
+      ],
+      "tests/README.md": [
+        "joinGroup",
+        "加群"
+      ],
+      "tests/mock.test.mjs": [
+        "answer",
+        "joinGroup",
+        "searchGroup",
+        "加群",
+        "答题"
+      ],
+      "tests/online-smoke.sh": [
+        "加群"
+      ],
+      "tests/timeout-check.mjs": [
+        "searchGroup"
+      ],
+      "tests/race-check.mjs": [
+        "joinGroup",
+        "searchGroup",
+        "加群"
+      ],
+      "tests/queue-check.mjs": [
+        "searchGroup"
+      ],
+      "napcat/plugins/napcat-plugin-joiner/package.json": [
+        "加群"
+      ],
+      "napcat/plugins/napcat-plugin-joiner/index.mjs": [
+        "answer",
+        "joinGroup",
+        "searchGroup",
+        "加群",
+        "验证问题"
+      ],
+      "napcat/plugins/napcat-plugin-joiner/page.html": [
+        "answer",
+        "加群",
+        "验证问题"
+      ],
+      "docs/visuals/architecture.svg": [
+        "joinGroup",
+        "searchGroup",
+        "加群"
+      ]
+    },
+    "keyword_file_total": 13,
+    "trials": {
+      "npm_manifest_check": {
+        "rc": 0,
+        "out": "{\n  \"name\": \"webqq\",\n  \"version\": \"1.6.5\",\n  \"scripts\": {\n    \"test\": \"node tests/run-all.mjs\"\n  }\n}\n"
+      }
+    },
+    "status": "cloned_and_probed"
+  },
+  {
+    "repo": "hlwtl/qqgj",
+    "claim": "关键词采集QQ群+验证码方式",
+    "url": "https://github.com/hlwtl/qqgj",
+    "started": "2026-12-26T02:38:24Z",
+    "github": {
+      "full_name": "hlwtl/qqgj",
+      "description": "对于QQ营销的人来说，在这里一款软件可以实现自动获客的作用 如果你的营销阵地是在QQ池子里面，那么这款软件可以帮助你更好的获客  软件功能  1.根据关键词采集QQ群信息；  2.可采集入群验证方式（免验证入群、输入验证信息、回答问题）；  3.可采集群管理员的QQ号；  4.可采集特定城市的群；  5.筛选删除不符合要求的群；  6.导出QQ群信息：群名称、验证方式、群号码、群主QQ号、群管理员QQ号、当前人数、最大人数、地区、分类、标签、简介、QQ群创建时间",
+      "stargazers_count": 1,
+      "pushed_at": "2024-08-18T08:59:03Z",
+      "archived": false,
+      "license": null,
+      "default_branch": "main",
+      "language": null,
+      "spdx": null
+    },
+    "clone_rc": 0,
+    "clone_log": "\n[stderr]\nCloning into '/tmp/qqgrp_probe_A/qqgj'...\n",
+    "file_count": 2,
+    "files_sample": [
+      "README.md",
+      "简介"
+    ],
+    "readme": "README.md",
+    "readme_head": "QQ综合工具箱 集合了几十项 功能 基本把所需功能集合为了一体，历时2年开发完善完成，现已全面成熟\n功能介绍链接https://flowus.cn/share/6cb0783a-e959-4374-a56a-09c0c1ce15a2\n自动同意群/好友等功能\n群发功能\n好友/群操作功能\n触发关键词回复功能\n同步转发功能\n监控新人进/退群功能 可设置自动发邮件\n群员增减提示功能\n自动聊天养号功能\n点赞等杂项功能\n导出群/好友/进群成员等功能\n批量加群/加好友功能\n自动换群功能\n群引流功能\n激活码进群功能\n群a拉至群b换群功能\n图片加水印，群成员有效期提醒等等几十项功能最新qq群成员提取，支持非管理员提取群成员，导出桌面文本/邮箱。特惠价，无时长限制，一直用/包更新对于QQ营销的人来说，在这里一款软件可以实现自动获客的作用\n功能概述\n\n监控对象：软件可以监控新进群的成员，和退群成员；\n\n自动发邮件：给进群或退群成员发送营销电子邮件（需自己导入发件箱，配置方法看这里。GM软件自带邮箱地址有效性验证功能。）；\n\n自动加人：可调用普通QQ、TIM、企点、企业QQ自动添加GM监控到的新成员为好友（此功能不能解除QQ的加人限制）；\n\n提取：提取指定时间段入群的群成员（此功能极为强大，善用！），或提取群内所有成员；\n\n越权：即使你不是群管理员，软件同样可以给监控到新成员，霸气越权；\n\n实时：新成员入群后，立刻被检测出来；\n\n共存：开启本软件的时候，PC版QQ和手机版QQ也可以在线，互不干扰；\n\n多账号：可同时监控多个QQ号的多个群，数量无限制；\n\n全网独家：本软件不是使用协议登录QQ，而是采用注入QQ进程并监听群成员行为的技术。采用此技术后，不仅用户操作方便，也不会存在QQ号被封的风险，全网独家技术；\n\n其它功能：弹窗提醒、弹窗置顶、声音提醒、提取QQ好友、QQ号转邮箱、实时保存监控到的群成员、只监控部分群、新成员导出为csv表格、仅导出QQ号为txt等。<img width=\"460\" alt=\"IMG_2939\" src=\"https://github.com/user-attachments/assets/4d780802-e6fa-4f4e-a9d0-4c79ae12348b\">\n![IMG_2937](https://github.com/user-attachments/assets/5e8cadb3-84a3-4fc2-ac7e-589a67517d71)\n![IMG_1723246950](https://github.com/user-attachments/assets/10fb163c-2890-4afb-9f5c-f143f3ac7200)\n![IMG_2752](https://github.com/user-attachments/assets/5cb2e630-610a-420f-9740-b67de38e6f82)\n![IMG_2750](https://github.com/user-attachments/assets/a5e11ef3-cacb-4b70-8ba1-bd739266a2c1)\n![IMG_2748](https://github.com/user-attachments/assets/c8f66cd5-1573-41eb-84f0-9c8c4feda83c)\n![IMG_1722473428](https://github.com/user-attachments/assets/7eaa18db-f1b7-4f0a-9251-fba621894549)\n![IMG_2752](https://github.com/user-attachments/assets/6fe997a2-55f5-468c-9c04-48d4131e2e20)\n![IMG_2748](https://github.com/user-attachments/assets/e73d1656-237b-4680-94c4-1d6b40e224e1)\n![IMG_2061](https://github.com/user-attachments/assets/5c2f09a1-e329-4bb1-aa06-89b751f8ab63)\n![IMG_2059](https://github.com/user-attachments/assets/264d9d72-702b-4c12-af7e-0e6bc6c4d9e4)\n<img width=\"960\" alt=\"IMG_2081\" src=\"https://github.com/user-attachments/assets/a06a0217-0556-453e-9be3-e0182260c168\">\n",
+    "readme_join_hits": [
+      "批量加群/加好友功能"
+    ],
+    "manifests": [],
+    "scanned_text_files": 2,
+    "keyword_hits": {
+      "README.md": [
+        "加群",
+        "批量"
+      ],
+      "简介": [
+        "采集群"
+      ]
+    },
+    "keyword_file_total": 2,
+    "trials": {},
+    "status": "cloned_and_probed"
+  },
+  {
+    "repo": "hlwtl/ubiquitous-couscous",
+    "claim": "MYQQ框架批量加群",
+    "url": "https://github.com/hlwtl/ubiquitous-couscous",
+    "started": "2026-12-26T02:38:25Z",
+    "github": {
+      "full_name": "hlwtl/ubiquitous-couscous",
+      "description": null,
+      "stargazers_count": 0,
+      "pushed_at": "2025-02-24T15:16:43Z",
+      "archived": false,
+      "license": null,
+      "default_branch": "main",
+      "language": null,
+      "spdx": null
+    },
+    "clone_rc": 0,
+    "clone_log": "\n[stderr]\nCloning into '/tmp/qqgrp_probe_A/ubiquitous-couscous'...\n",
+    "file_count": 1,
+    "files_sample": [
+      "README.md"
+    ],
+    "readme": "README.md",
+    "readme_head": "QQ综合引流。软件在MYQQ最新版框架上运行，内置框架，所有功能均已更新到最新2024年\n\n详细功能如下：\n\n1.多线程多账号软件内登录QQ，实时关注账号使用情况，显示登录在框架上的QQ，可一键刷新， 可一键刷新正在使用QQ的好友和群列表，列表右击可以切换QQ\n\n2.监控监听和同意好用功能,可全选已加QQ群进行监控也可自定义选择群监控,可设置自动同意新好友的申请,同意好友后自动设置时间间隔和内容发消息,群设置进群后自动同意进群（需管理员权限），自动发送欢迎消息，自动私聊新进群好友\n\n3.群发群、群发好友、群发群成员,好友列表可勾选要群发的对象，后面一键导入群发，支持全选、反选, 支持群发群，可自定义全选，反选,支持群发群成员，可在不加好友的情况下，导出群成员，进行群发,支持消息间隔群发，定制群发，循环次数群发，防封号\n\n4.关键词监控群自动回复，可设置多个出发关键词，设置回复内容，所有群监控，群成员出发关键词自动回复设置的内容，可设置间隔时间和延时发送\n\n5.群消息转发，可以在群成员在群消息发送后进行转发\n\n6.自动加人，导入需要加的QQ号，设置时间，数量等，批量加好友\n\n7.拉人进群功能暂不可用，可批量邀请群成员或好友进群。设置他人群号和要拉的群号，进行拉人\n\n8.采集QQ群，可设置关键词，批量采集QQ群\n\n9.自动加群，导入需要加的群，设置时间间隔等等参数后，一键批量加群。也可批量退禁言群\n\n10.监控新人进群发邮件。设置好需要监控的群，只要有新人进群，设置内容，自动发送邮件\n\n11.监控新人进群加好友，监控的群，有新人进群后，自动添加对方为好友\n\n12.自动加群成员，选则群，提取群成员后，设置间隔时间等参数，自动加对方为好友\n\n13.邮件批量发送![IMG_5611](https://github.com/user-attachments/assets/4e7d7352-bd91-471c-a9e3-2e6c03daf353)\n![IMG_5612](https://github.com/user-attachments/assets/d71db894-3f03-4a18-8145-f5a1801e5797)\n![IMG_5613](https://github.com/user-attachments/assets/1ebd54ee-441b-41a1-a134-eb44c759b5fb)\n![IMG_5614](https://github.com/user-attachments/assets/6d1283af-5398-488e-a092-6cd891dbdb71)\n![IMG_5616](https://github.com/user-attachments/assets/5792eb7e-7441-42b2-8335-35e1c4714680)\n![IMG_5615](https://github.com/user-attachments/assets/bfd4acc3-1b25-4b5e-9e6f-d16acf7e7ab4)\n![IMG_5617](https://github.com/user-attachments/assets/d4787ff3-0a67-4e89-a1b4-8519f017c239)\n![IMG_5618](https://github.com/user-attachments/assets/38a68927-f93d-4633-bcd8-5e79ec2b0ff7)\n![IMG_5619](https://github.com/user-attachments/assets/f7f8a1fc-9adb-4b7b-b71f-d66961324c7e)\n![IMG_5620](https://github.com/user-attachments/assets/aa01a7ec-8b5a-4e13-9e9d-e95372e8f76f)\n![IMG_5621](https://github.com/user-attachments/assets/c403ca81-0e55-4716-bd72-cb2acb417629)\n",
+    "readme_join_hits": [
+      "9.自动加群，导入需要加的群，设置时间间隔等等参数后，一键批量加群。也可批量退禁言群",
+      "12.自动加群成员，选则群，提取群成员后，设置间隔时间等参数，自动加对方为好友"
+    ],
+    "manifests": [],
+    "scanned_text_files": 1,
+    "keyword_hits": {
+      "README.md": [
+        "加群",
+        "批量"
+      ]
+    },
+    "keyword_file_total": 1,
+    "trials": {},
+    "status": "cloned_and_probed"
+  }
+]
