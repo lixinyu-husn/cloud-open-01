@@ -1,0 +1,23 @@
+{
+  "id": "v52-40",
+  "status": "failed",
+  "started_at": "2026-12-30T03:32:11+00:00",
+  "finished_at": "2026-12-30T03:32:12+00:00",
+  "duration_sec": 0.12,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 11145
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-01/cloud-open-01/results/v52-40/job.py\", line 199, in <module>\n    SPEC = {\"domain\": \"software_nix\", \"category\": \"software\", \"base\": \"https://search.nixos.org/backend/latest-42-nixos-25.05/packages?query={q}&size=100&from={start}\", \"kind\": \"json_path\", \"path\": \"packages\", \"regex\": {\"id\": \"pname\", \"title\": \"pname\", \"summary\": \"description\", \"url\": \"attribute\", \"version\": \"version\"}, \"fields\": {}, \"queries\": [\"artificial intelligence\", \"machine learning\", \"open source\", \"climate change\", \"quantum computing\", \"biotechnology\", \"robotics\", \"cybersecurity\"], \"pages\": 2, \"cloud\": true, \"bot\": false, \"prefix\": \"\", \"opts\": {}, \"note\": \"v51 401，云端重试\"}\n                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     ^^^^\nNameError: name 'true' is not defined. Did you mean: 'True'?\n",
+  "exit_code": 1
+}
