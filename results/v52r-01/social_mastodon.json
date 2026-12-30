@@ -1,0 +1,1 @@
+{"lane": 1, "domain": "social_mastodon", "category": "text", "url": "https://mastodon.social/api/v2/search?q=climate%20change&type=statuses&limit=40", "count": 0, "error": "empty_extract", "errors": ["empty_extract"], "items": []}

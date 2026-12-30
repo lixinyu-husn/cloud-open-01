@@ -1,0 +1,47 @@
+{
+  "id": "v52r-01",
+  "status": "ok",
+  "started_at": "2026-12-30T04:15:07+00:00",
+  "finished_at": "2026-12-30T04:15:11+00:00",
+  "duration_sec": 3.66,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 14560
+    },
+    {
+      "path": "knowledge_wikimedia_pageviews.json",
+      "bytes": 255
+    },
+    {
+      "path": "knowledge_wikipedia_en.json",
+      "bytes": 59045
+    },
+    {
+      "path": "scholar_zenodo.json",
+      "bytes": 326
+    },
+    {
+      "path": "social_mastodon.json",
+      "bytes": 230
+    },
+    {
+      "path": "software_chocolatey.json",
+      "bytes": 268
+    },
+    {
+      "path": "software_ustc_mirror.json",
+      "bytes": 212
+    }
+  ],
+  "stdout_tail": "DOMAIN knowledge_wikipedia_en 194 \nDOMAIN knowledge_wikimedia_pageviews 0 empty_extract\nDOMAIN social_mastodon 0 empty_extract\nDOMAIN scholar_zenodo 0 HTTP Error 403: Forbidden\nDOMAIN software_chocolatey 0 HTTP Error 400: Bad Request\nDOMAIN software_ustc_mirror 0 HTTP Error 403: Forbidden\n",
+  "exit_code": 0
+}
