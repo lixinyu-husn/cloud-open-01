@@ -305,6 +305,16 @@
    "kind": "local_registered",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "max_age_sec": 21600
+  },
+  {
+   "id": "CLOUD:guardian-fresh-check",
+   "name": "Guardian Fresh Check (Actions GITHUB_TOKEN independent quota)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "guardian-fresh-check.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
   }
  ]
 }
