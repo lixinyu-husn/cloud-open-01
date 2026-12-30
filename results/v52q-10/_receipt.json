@@ -1,0 +1,43 @@
+{
+  "id": "v52q-10",
+  "status": "ok",
+  "started_at": "2026-12-30T04:12:05+00:00",
+  "finished_at": "2026-12-30T04:13:20+00:00",
+  "duration_sec": 75.51,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 14047
+    },
+    {
+      "path": "knowledge_wikimedia_dumps.json",
+      "bytes": 28745
+    },
+    {
+      "path": "scholar_gutendex.json",
+      "bytes": 1476
+    },
+    {
+      "path": "social_v2ex.json",
+      "bytes": 1413
+    },
+    {
+      "path": "software_nix.json",
+      "bytes": 381
+    },
+    {
+      "path": "software_tuna_mirror.json",
+      "bytes": 222
+    }
+  ],
+  "stdout_tail": "DOMAIN knowledge_wikimedia_dumps 141 \nDOMAIN social_v2ex 8 \nDOMAIN scholar_gutendex 1 \nDOMAIN software_nix 0 HTTP Error 401: Unauthorized\nDOMAIN software_tuna_mirror 0 HTTP Error 403: Forbidden\n",
+  "exit_code": 0
+}
