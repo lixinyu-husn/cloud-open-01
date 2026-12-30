@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-01",
  "status": "alive",
  "source": "cloud",
- "at": "2026-12-30T03:39:10+00:00",
+ "at": "2026-12-30T03:43:01+00:00",
  "runner_os": "ubuntu-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -59,10 +59,7 @@
   "checked": 32,
   "healthy": 32,
   "dead": [],
-  "repaired": [
-   null,
-   null
-  ],
+  "repaired": [],
   "stage_kinds": [
    "DISCOVER",
    "SCHEDULE",
@@ -331,25 +328,7 @@
    "reason": ""
   }
  ],
- "repair_receipts": [
-  {
-   "type": "triad_sibling",
-   "target": "B",
-   "result": "repaired",
-   "workflow_rebuilt": false
-  },
-  {
-   "type": "triad_sibling",
-   "target": "C",
-   "result": "repaired",
-   "workflow_rebuilt": false
-  },
-  {
-   "type": "triad_sibling",
-   "result": "dispatch_failed",
-   "code": 404
-  }
- ],
+ "repair_receipts": [],
  "isolation": {
   "independent_repo": true,
   "independent_state_namespace": true,
