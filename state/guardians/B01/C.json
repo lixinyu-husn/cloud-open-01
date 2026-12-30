@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-01",
  "status": "stage_degraded",
  "source": "cloud",
- "at": "2026-12-30T03:02:12+00:00",
+ "at": "2026-12-30T03:04:52+00:00",
  "runner_os": "macos-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -56,7 +56,7 @@
  ],
  "stage_health": {
   "checked": 31,
-  "healthy": 18,
+  "healthy": 14,
   "dead": [
    "CLOUD:always-on-a",
    "CLOUD:always-on-b",
@@ -64,20 +64,19 @@
    "CLOUD:always-on-heal",
    "CLOUD:endless-paint",
    "CLOUD:immortality-umbrella",
+   "CLOUD:omni-deep-armor-swarm-100",
    "CLOUD:omni-deep-armor",
    "CLOUD:omni-relay-key-harvester",
+   "CLOUD:omni-swarm-1e8",
    "CLOUD:overnight-watchdog",
+   "CLOUD:triad-keepalive-a",
+   "CLOUD:triad-keepalive-b",
    "CLOUD:triad-keepalive-c",
    "CLOUD:wb-remote-healer",
    "CLOUD:wish-video-24x7",
    "CLOUD:wish-video-immortal"
   ],
-  "repaired": [
-   "CLOUD:wish-video-24x7",
-   "CLOUD:wish-video-immortal",
-   null,
-   null
-  ],
+  "repaired": [],
   "stage_kinds": [
    "DISCOVER",
    "SCHEDULE",
@@ -166,8 +165,8 @@
    "name": "AI 24x7 Omni Deep Armor Swarm 100 -> Hourly Fusion",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:omni-deep-armor",
@@ -206,8 +205,8 @@
    "name": "AI 24x7 Omni 100M Self-Iterating Projects (5m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:omni-web-video-sweep-v46",
@@ -230,16 +229,16 @@
    "name": "AI 24x7 Triad Keepalive A (triangle mutual heal + real repair)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:triad-keepalive-b",
    "name": "AI 24x7 Triad Keepalive B (triangle mutual heal + real repair)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:triad-keepalive-c",
@@ -371,6 +370,11 @@
   },
   {
    "type": "project",
+   "id": "CLOUD:omni-deep-armor-swarm-100",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
    "id": "CLOUD:omni-deep-armor",
    "result": "cooldown"
   },
@@ -381,7 +385,22 @@
   },
   {
    "type": "project",
+   "id": "CLOUD:omni-swarm-1e8",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
    "id": "CLOUD:overnight-watchdog",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:triad-keepalive-a",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:triad-keepalive-b",
    "result": "cooldown"
   },
   {
@@ -397,41 +416,27 @@
   {
    "type": "project",
    "id": "CLOUD:wish-video-24x7",
-   "result": "dispatched",
-   "workflow": "wish-video-24x7.yml",
-   "code": 204
+   "result": "cooldown"
   },
   {
    "type": "project",
    "id": "CLOUD:wish-video-immortal",
-   "result": "dispatched",
-   "workflow": "wish-video-immortal.yml",
-   "code": 204
+   "result": "cooldown"
   },
   {
    "type": "triad_sibling",
    "target": "A",
-   "result": "repaired",
-   "workflow_rebuilt": false
+   "result": "cooldown"
   },
   {
    "type": "triad_sibling",
    "target": "B",
-   "result": "repaired",
-   "workflow_rebuilt": false
-  },
-  {
-   "type": "triad_sibling",
-   "result": "dispatch_failed",
-   "code": 404
+   "result": "cooldown"
   },
   {
    "type": "cross_triangle",
-   "from": "B01",
    "target": "B03",
-   "result": "dispatch_failed",
-   "workflow_rebuilt": false,
-   "code": 404
+   "result": "cooldown"
   }
  ],
  "isolation": {
