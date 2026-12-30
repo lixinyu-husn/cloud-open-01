@@ -1,0 +1,23 @@
+{
+  "id": "v48p-10",
+  "status": "failed",
+  "started_at": "2026-12-30T01:33:50+00:00",
+  "finished_at": "2026-12-30T01:33:50+00:00",
+  "duration_sec": 0.04,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 1521
+    }
+  ],
+  "stdout_tail": "\n[stderr]\nTraceback (most recent call last):\n  File \"/home/runner/work/cloud-open-01/cloud-open-01/results/v48p-10/job.py\", line 5, in <module>\n    lang=zh; kw=科技\n         ^^\nNameError: name 'zh' is not defined. Did you mean: 'h'?\n",
+  "exit_code": 1
+}
