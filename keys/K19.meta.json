@@ -1,0 +1,21 @@
+{
+  "key_id": "K19",
+  "generation": 1,
+  "salt": "9a4bc314abb19990095b4fd1bfca66d9",
+  "owner_name": "豆奶",
+  "owner_uid": "c40b6aa2-de1e-49ba-8d50-144411fe78e6",
+  "base_fp": "3d6bbaab9402",
+  "server_repo": "lixinyu-husn/cloud-open-01",
+  "envelope": "keys/K19-gen1.enc",
+  "cron": "18 */2 * * *",
+  "concurrency_group": "eternal-K19",
+  "triad_group": "T07",
+  "triad_role": "A",
+  "peers": [
+    "K20",
+    "K21",
+    "K49",
+    "K50"
+  ],
+  "credential_status": "active"
+}
