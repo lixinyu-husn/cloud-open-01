@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-01",
  "status": "stage_degraded",
  "source": "cloud",
- "at": "2026-12-30T18:00:29+00:00",
+ "at": "2026-12-30T23:30:18+00:00",
  "runner_os": "ubuntu-24.04",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -54,11 +54,7 @@
  "auto_24h_discovery": {
   "enabled": true,
   "scope": "all active scheduled 24h tasks",
-  "enrolled_this_run": [
-   [
-    "CLOUD:cloud-qq-password-login"
-   ]
-  ]
+  "enrolled_this_run": []
  },
  "sibling_roles": [
   "A",
@@ -66,10 +62,11 @@
  ],
  "stage_health": {
   "checked": 37,
-  "healthy": 31,
+  "healthy": 30,
   "dead": [
+   "CLOUD:always-on-a",
+   "CLOUD:always-on-b",
    "CLOUD:omni-efficiency-swarm-1000",
-   "CLOUD:wb-remote-healer",
    "CLOUD:wish-video-24x7",
    "CLOUD:wish-video-immortal",
    "CROSS:wb-token-cloud-probe",
@@ -94,16 +91,16 @@
    "name": "AI 24x7 Cloud Loop A",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:failure"
   },
   {
    "id": "CLOUD:always-on-b",
    "name": "AI 24x7 Cloud Loop B",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:failure"
   },
   {
    "id": "CLOUD:always-on-c",
@@ -167,7 +164,7 @@
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
    "healthy": true,
-   "reason": ""
+   "reason": "in_flight:queued"
   },
   {
    "id": "CLOUD:omni-deep-armor",
@@ -254,8 +251,8 @@
    "name": "WB Remote Healer (10m, free-model, zero WB restart)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:cancelled"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:wb-triad-a",
@@ -388,24 +385,24 @@
  ],
  "repair_receipts": [
   {
-   "type": "auto_24h_discovery",
-   "result": "enrolled",
-   "new_tasks": [
-    "CLOUD:cloud-qq-password-login"
-   ]
+   "type": "project",
+   "id": "CLOUD:always-on-a",
+   "result": "dispatch_failed",
+   "workflow": "always-on-a.yml",
+   "code": 403
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:always-on-b",
+   "result": "dispatch_failed",
+   "workflow": "always-on-b.yml",
+   "code": 403
   },
   {
    "type": "project",
    "id": "CLOUD:omni-efficiency-swarm-1000",
    "result": "dispatch_failed",
    "workflow": "omni-efficiency-swarm-1000.yml",
-   "code": 403
-  },
-  {
-   "type": "project",
-   "id": "CLOUD:wb-remote-healer",
-   "result": "dispatch_failed",
-   "workflow": "wb-remote-healer.yml",
    "code": 403
   },
   {
