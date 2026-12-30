@@ -355,6 +355,16 @@
    "max_age_sec": 7200,
    "discovered_automatically": true,
    "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:cloud-qq-password-login",
+   "name": "QQ Cloud Password Login (3928814911)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "cloud-qq-password-login.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
   }
  ]
 }
