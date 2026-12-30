@@ -38,7 +38,7 @@ jobs:
         run: python guardian_triad.py --basket B01 --role A --source cloud
 
   guardian_b:
-    name: 'Guardian B (ubuntu-24.04)'
+    name: 'Guardian B (ubuntu)'
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
@@ -53,7 +53,7 @@ jobs:
         run: python guardian_triad.py --basket B01 --role B --source cloud
 
   guardian_c:
-    name: 'Guardian C (macos)'
+    name: 'Guardian C (ubuntu)'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
