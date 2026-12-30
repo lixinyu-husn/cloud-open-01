@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-01",
  "status": "stage_degraded",
  "source": "cloud",
- "at": "2026-12-30T03:03:33+00:00",
+ "at": "2026-12-30T03:04:57+00:00",
  "runner_os": "ubuntu-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -56,10 +56,11 @@
  ],
  "stage_health": {
   "checked": 31,
-  "healthy": 15,
+  "healthy": 14,
   "dead": [
    "CLOUD:always-on-a",
    "CLOUD:always-on-b",
+   "CLOUD:always-on-c",
    "CLOUD:always-on-heal",
    "CLOUD:endless-paint",
    "CLOUD:immortality-umbrella",
@@ -75,9 +76,7 @@
    "CLOUD:wish-video-24x7",
    "CLOUD:wish-video-immortal"
   ],
-  "repaired": [
-   null
-  ],
+  "repaired": [],
   "stage_kinds": [
    "DISCOVER",
    "SCHEDULE",
@@ -110,8 +109,8 @@
    "name": "AI 24x7 Cloud Loop C (hourly watchdog)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:None"
   },
   {
    "id": "CLOUD:always-on-heal",
@@ -351,6 +350,11 @@
   },
   {
    "type": "project",
+   "id": "CLOUD:always-on-c",
+   "result": "cooldown"
+  },
+  {
+   "type": "project",
    "id": "CLOUD:always-on-heal",
    "result": "cooldown"
   },
@@ -427,13 +431,7 @@
   {
    "type": "triad_sibling",
    "target": "C",
-   "result": "repaired",
-   "workflow_rebuilt": false
-  },
-  {
-   "type": "triad_sibling",
-   "result": "dispatch_failed",
-   "code": 404
+   "result": "cooldown"
   }
  ],
  "isolation": {
