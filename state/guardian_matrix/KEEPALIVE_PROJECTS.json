@@ -315,6 +315,46 @@
    "max_age_sec": 7200,
    "discovered_automatically": true,
    "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:cloud-qq-immortal-login",
+   "name": "QQ Immortal Cloud Login (state import + UIA verify)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "cloud-qq-immortal-login.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:cloud-qq-immortal-v2",
+   "name": "QQ Immortal Cloud Login V2 (QR-once + Cache state + strict verify)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "cloud-qq-immortal-v2.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:cloud-qq-login",
+   "name": "QQ Cloud Login (Official Client)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "cloud-qq-login.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:cloud-qq-qr-live",
+   "name": "QQ Cloud QR Live (Fast)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "cloud-qq-qr-live.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
   }
  ]
 }
