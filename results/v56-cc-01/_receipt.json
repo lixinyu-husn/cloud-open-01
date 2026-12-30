@@ -1,0 +1,27 @@
+{
+  "id": "v56-cc-01",
+  "status": "ok",
+  "started_at": "2026-12-30T06:22:14+00:00",
+  "finished_at": "2026-12-30T06:22:15+00:00",
+  "duration_sec": 1.35,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "CC_SHARD.jsonl",
+      "bytes": 44684242
+    },
+    {
+      "path": "job.py",
+      "bytes": 1247
+    }
+  ],
+  "stdout_tail": "CHUNK 3 ROWS 35598\nCHUNK 13 ROWS 71736\nCHUNK 23 ROWS 107241\nSHARD_DONE 107241\n",
+  "exit_code": 0
+}
