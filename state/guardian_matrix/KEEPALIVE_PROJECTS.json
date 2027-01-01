@@ -365,6 +365,116 @@
    "max_age_sec": 7200,
    "discovered_automatically": true,
    "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:omni-evolve-line-01",
+   "name": "全知系统·信息池分线 01 (24x7)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "omni-evolve-line-01.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:omni-evolve-line-02",
+   "name": "全知系统·信息池分线 02 (24x7)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "omni-evolve-line-02.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:omni-evolve-line-03",
+   "name": "全知系统·信息池分线 03 (24x7)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "omni-evolve-line-03.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:omni-evolve-line-04",
+   "name": "全知系统·信息池分线 04 (24x7)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "omni-evolve-line-04.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:omni-evolve-line-05",
+   "name": "全知系统·信息池分线 05 (24x7)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "omni-evolve-line-05.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:omni-evolve-line-06",
+   "name": "全知系统·信息池分线 06 (24x7)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "omni-evolve-line-06.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:omni-evolve-line-07",
+   "name": "全知系统·信息池分线 07 (24x7)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "omni-evolve-line-07.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:omni-evolve-line-08",
+   "name": "全知系统·信息池分线 08 (24x7)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "omni-evolve-line-08.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:omni-evolve-line-09",
+   "name": "全知系统·信息池分线 09 (24x7)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "omni-evolve-line-09.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:omni-evolve-line-10",
+   "name": "全知系统·信息池分线 10 (24x7)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "omni-evolve-line-10.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:omni-evolve-watchdog",
+   "name": "全知系统·信息池十分线永生守望 (5m)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "omni-evolve-watchdog.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
   }
  ]
 }
