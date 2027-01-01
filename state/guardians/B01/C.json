@@ -6,7 +6,7 @@
  "repo": "lixinyu-husn/cloud-open-01",
  "status": "stage_degraded",
  "source": "cloud",
- "at": "2026-12-31T19:45:16+00:00",
+ "at": "2027-01-01T01:14:27+00:00",
  "runner_os": "ubuntu-latest",
  "triangle_size": 3,
  "guardians_per_project": 60,
@@ -64,9 +64,9 @@
   "checked": 37,
   "healthy": 30,
   "dead": [
-   "CLOUD:always-on-b",
    "CLOUD:always-on-c",
-   "CLOUD:omni-hourly-coupling",
+   "CLOUD:immortality-umbrella",
+   "CLOUD:omni-swarm-1e8",
    "CLOUD:wish-video-24x7",
    "CLOUD:wish-video-immortal",
    "CROSS:wb-token-cloud-probe",
@@ -100,8 +100,8 @@
    "name": "AI 24x7 Cloud Loop B",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:failure"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:always-on-c",
@@ -132,8 +132,8 @@
    "name": "AI 24x7 Immortality Umbrella (5m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:failure"
   },
   {
    "id": "CLOUD:omni-ask-evolve",
@@ -188,8 +188,8 @@
    "name": "AI 24x7 Omni Hourly Coupling & Recursive 100M Replacement (1H)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": false,
-   "reason": "last_run_failed:failure"
+   "healthy": true,
+   "reason": ""
   },
   {
    "id": "CLOUD:omni-relay-key-harvester",
@@ -204,8 +204,8 @@
    "name": "AI 24x7 Omni 100M Self-Iterating Projects (5m)",
    "kind": "cloud_workflow",
    "repo": "lixinyu-husn/ai-24x7-cloud-loop",
-   "healthy": true,
-   "reason": ""
+   "healthy": false,
+   "reason": "last_run_failed:failure"
   },
   {
    "id": "CLOUD:omni-web-video-sweep-v46",
@@ -387,13 +387,6 @@
  "repair_receipts": [
   {
    "type": "project",
-   "id": "CLOUD:always-on-b",
-   "result": "dispatch_failed",
-   "workflow": "always-on-b.yml",
-   "code": 403
-  },
-  {
-   "type": "project",
    "id": "CLOUD:always-on-c",
    "result": "dispatch_failed",
    "workflow": "always-on-c.yml",
@@ -401,9 +394,16 @@
   },
   {
    "type": "project",
-   "id": "CLOUD:omni-hourly-coupling",
+   "id": "CLOUD:immortality-umbrella",
    "result": "dispatch_failed",
-   "workflow": "omni-hourly-coupling.yml",
+   "workflow": "immortality-umbrella.yml",
+   "code": 403
+  },
+  {
+   "type": "project",
+   "id": "CLOUD:omni-swarm-1e8",
+   "result": "dispatch_failed",
+   "workflow": "omni-swarm-1e8.yml",
    "code": 403
   },
   {
