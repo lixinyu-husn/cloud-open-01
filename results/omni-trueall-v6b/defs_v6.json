@@ -1,0 +1,1666 @@
+{
+ "utc": "2027-01-02T08:33:51Z",
+ "total": 175,
+ "closed": 73,
+ "open": [
+  "含义",
+  "客观世界",
+  "能力",
+  "知道",
+  "意义",
+  "一切",
+  "客观事物",
+  "运载",
+  "功能",
+  "实践",
+  "规则",
+  "真全知闭包",
+  "真全知闭",
+  "全知闭包",
+  "真全知",
+  "全知闭",
+  "知闭包",
+  "真全",
+  "知闭",
+  "闭包",
+  "事物",
+  "客观",
+  "真全知闭包种",
+  "全知闭包种子",
+  "知闭包种子定",
+  "全知闭包种",
+  "知闭包种子",
+  "闭包种子定",
+  "知闭包种",
+  "闭包种子",
+  "包种子定",
+  "闭包种",
+  "包种子",
+  "种子定",
+  "包种",
+  "子定",
+  "百度百",
+  "度百科",
+  "度百",
+  "真全知闭包定",
+  "全知闭包定义",
+  "全知闭包定",
+  "知闭包定义",
+  "知闭包定",
+  "闭包定义",
+  "闭包定",
+  "包定义",
+  "包定",
+  "文维基百科",
+  "文维基百",
+  "文维基",
+  "维基百",
+  "基百科",
+  "文维",
+  "基百",
+  "质押",
+  "代币",
+  "基本",
+  "确定",
+  "包括",
+  "识论",
+  "本项目",
+  "本项",
+  "领域",
+  "特定",
+  "能够",
+  "体论",
+  "作用",
+  "各种",
+  "客观世",
+  "观世界",
+  "观世",
+  "代币质押",
+  "代币质",
+  "币质押",
+  "币质",
+  "一种",
+  "方面",
+  "主要",
+  "透过",
+  "获得",
+  "持续",
+  "用来",
+  "内容指",
+  "指事物",
+  "容指",
+  "各种事",
+  "种事",
+  "项目是一",
+  "目是一",
+  "待办",
+  "支持",
+  "用户通过质押",
+  "户通过质押平",
+  "通过质押平台",
+  "用户通过质",
+  "户通过质押",
+  "通过质押平",
+  "过质押平台",
+  "用户通过",
+  "户通过质",
+  "通过质押"
+ ],
+ "defs": 121,
+ "sec": 8.83,
+ "rows": [
+  {
+   "term": "全知",
+   "defs": [
+    {
+     "src": "中文维基百科《全知》",
+     "text": "全知（英語：omniscience，/ɒmˈnɪʃəns/）",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "信息",
+   "defs": [
+    {
+     "src": "中文维基百科《信息》",
+     "text": "信息（英語：information）是一项抽象的概念，指可被传达之事物",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《信息》",
+     "text": "任何不完全是随机的自然过程以及任何媒介中可观察的模式都可以说传达了某种数量的信息",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "全部",
+   "defs": [
+    {
+     "src": "中文维基百科《全部 (Beyond精選專輯)》",
+     "text": "《全部》是滾石替beyond發行的精選集",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "定义",
+   "defs": [
+    {
+     "src": "中文维基百科《定义》",
+     "text": "定义是人为订定的，是用以规范词语或概念的陈述，属于一种规定，并非推理的结论",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "解释",
+   "defs": [
+    {
+     "src": "中文维基百科《解釋》",
+     "text": "解釋是一組陳述，通常用來描述一組事實，闡明這些事實的原因、背景和後果",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《解釋》",
+     "text": "在哲學中，解釋是一組陳述，它使對象、事件或事態的存在或發生變得可理解",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "含义",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "知识",
+   "defs": [
+    {
+     "src": "中文维基百科《知识》",
+     "text": "知识是对某个主题「認知」與「識別」的行為藉以确信的认识，并且这些认识拥有潜在的能力为特定目的而使用",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《知识》",
+     "text": "认知事物的能力是哲学中充满争议的中心议题之一，并且拥有它自己的分支—知识论",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "不确定性",
+   "defs": [
+    {
+     "src": "中文维基百科《不确定性》",
+     "text": "不确定性（英語：uncertainty，incertitude）或不确定度，是指涉及不完美或未知信息的情境",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《不确定性》",
+     "text": "在计量学中，不确定性是表征测量结果分散性的参数，也是描述未定误差特征的量值，一般用可能发生的概率或区间表示",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "熵",
+   "defs": [
+    {
+     "src": "中文维基百科《熵》",
+     "text": "熵（shāng）（Entropy）是一種測量在動力學方面不能做功的能量總數，也就是當總體的熵增加，其做功能力也下降，熵的量度正是能量退化的指標",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《熵》",
+     "text": "熵亦被用於計算一個系統中的失序現象，也就是計算該系統混亂的程度",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "数据",
+   "defs": [
+    {
+     "src": "中文维基百科《数据》",
+     "text": "数据（英語：data，台湾作资料），是透过观测得到的数字性的特征或信息",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《数据》",
+     "text": "更专业地说，数据是一组关于一个或多个人或对象的定性或定量变量",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "信号",
+   "defs": [
+    {
+     "src": "中文维基百科《信号》",
+     "text": "訊號（英語：signal）或讯号，可指",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "载体",
+   "defs": [
+    {
+     "src": "中文维基百科《载体》",
+     "text": "载体 (化学)：化学术语，指在化学反应过程中的催化剂或中间生成物",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《载体》",
+     "text": "载体 (生物学)：是一多义词，可指疾病的携带者和传播者、分子克隆的运载单位、微生物附着的承载表面",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "客观世界",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "状态",
+   "defs": [
+    {
+     "src": "中文维基百科《状态》",
+     "text": "與状态空间相關之基本概念 一个物理系统所处的状况，由一组物理量来定义 物理系统的状态亦可於状态空间中描述",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "运动",
+   "defs": [
+    {
+     "src": "中文维基百科《体育运动》",
+     "text": "体育运动或运动競技是通过身体锻炼、训练、竞技比赛等方式达到增强体质，提高技术，丰富文化生活为目的之社会活动，包括所有形式的竞技身體活動或游戏",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《体育运动》",
+     "text": "体育运动是对于所有有组织或无组织参与，通过使用、维持或改进体能，为参与者提供娱乐的竞技性身体运动的总称",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "决策",
+   "defs": [
+    {
+     "src": "中文维基百科《决策》",
+     "text": "每个决策过程都会以产生最终决定、选取最终选择为目标",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "能力",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "存在",
+   "defs": [
+    {
+     "src": "中文维基百科《存在》",
+     "text": "存在指具有客觀现实的状态，與不存在相對",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《存在》",
+     "text": "存在常與本质互相對照：实体之本質指其基本特徵或性質，即使不知道該实体是否存在，也能理解其本質",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "视角",
+   "defs": [
+    {
+     "src": "中文维基百科《視角》",
+     "text": "在攝影學中，視角（英語：angle of view）是在一般環境中，相機可以接收影像的角度範圍",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《視角》",
+     "text": "需要注意的是，視角與成像範圍（angle of coverage）不同",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "知道",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "内容",
+   "defs": [
+    {
+     "src": "中文维基百科《内容》",
+     "text": "内容（Content）可以指",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "消息",
+   "defs": [
+    {
+     "src": "中文维基百科《訊息》",
+     "text": "消息（法語：Message，港澳台作讯息）是一段獨立的溝通內容，由傳送者傳達給一個或多個對象，並期望他們充分接收",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《訊息》",
+     "text": "訊息可以用不同的方式傳達，包括信差、電報及電子匯流排",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "意义",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "语义",
+   "defs": [
+    {
+     "src": "中文维基百科《语义学》",
+     "text": "语义（semanteme）是语言单位本身具有的意义，其强调客观存在意义，意义应唯一，属语言意义",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《语义学》",
+     "text": "虽然各个学科之间对语义学的研究有一定的共同性，但是具体的研究方法和内容大相径庭",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "本体论",
+   "defs": [
+    {
+     "src": "中文维基百科《本体论 (哲学)》",
+     "text": "本体论（英語：Ontology），或译存在论、存有论等，是哲学的一个分支，研究存在、存有、生成和现实等概念",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《本体论 (哲学)》",
+     "text": "本体论有时被称为存有科学（英語：science of being），属于哲学的主要分支形而上学",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "认识论",
+   "defs": [
+    {
+     "src": "中文维基百科《认识论》",
+     "text": "认识论专业领域提出的问题包括：“人们如何建立与知识相关问题的形式模型？（形式认识论）”、“不同种类知识变化的历史条件是什么？（历史认识论）”、“认识论探究的方法、目的和主题是什么？（元认识论）”，以及 “人们是如何共同认识的？（社會認識論）”等",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "物质",
+   "defs": [
+    {
+     "src": "中文维基百科《物质》",
+     "text": "在物理科学中，物质是指具有质量，拥有体积并占据空间的物体",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《物质》",
+     "text": "物质通常包括原子或原子构成的任何事物，以及任何既有静止质量又有体积的粒子或这些粒子的组合",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "意识",
+   "defs": [
+    {
+     "src": "中文维基百科《意识》",
+     "text": "进一步的解释，意识是机体对周围环境及自身的认知能力和觉察能力，也是大脑高级神经中枢功能活动的综合表现或状况，具有“感觉体验”（视、听、体感觉等）和“非感觉体验”（意志、情绪、记忆和思维等）等多种要素",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《意识》",
+     "text": "一般说来，意识包含知觉（意识包括了知觉、记忆、思考、情感等多个方面），但在某些特定条件下，知觉过程可能以“无意识知觉”的形式发生，即不伴随明确的意识体验",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "宇宙",
+   "defs": [
+    {
+     "src": "中文维基百科《宇宙》",
+     "text": "宇宙（英語：universe，拉丁語：universum）包括所有的空間、時間及其內容",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《宇宙》",
+     "text": "今天，宇宙已經膨脹到只有部分範圍可被人類觀測，即所謂的可觀測宇宙，其直徑大約為930億光年，而整個宇宙的空間大小（如果有的話）仍然未知",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "一切",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "形式",
+   "defs": [
+    {
+     "src": "中文维基百科《形式》",
+     "text": "代数形式，數學上的某類函數，简称“形式”，如",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "物理",
+   "defs": [
+    {
+     "src": "中文维基百科《物理学》",
+     "text": "物理學或物理（英語：physics）是研究物質、能量的本質與性質的自然科學",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《物理学》",
+     "text": "由於物質與能量是所有科學研究的必須涉及的基本要素，所以物理學是自然科學中最基礎的學科之一",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "系统",
+   "defs": [
+    {
+     "src": "中文维基百科《系統》",
+     "text": "系统（英語：system）泛指由一群有关联的个体组成，根据某种规则运作，能完成个别元件不能单独完成的工作的群体",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《系統》",
+     "text": "系统具有若干共同的属性和特征，包括结构、功能、行为和互联性",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "世界",
+   "defs": [
+    {
+     "src": "中文维基百科《世界》",
+     "text": "世界（英語：world）一詞通常作为指容纳所有事务的总空间的代稱，指现实的整体，但不同领域和流派对世界的本质概念理解不尽相同",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《世界》",
+     "text": "在这个意义上，世界历史是指整个人类历史",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "能量",
+   "defs": [
+    {
+     "src": "中文维基百科《能量》",
+     "text": "能量（英語：energy，詞源古希臘語：ἐνέργεια，羅馬化：energeia，意为「活動、操作」）在物理學中是一個間接觀察到的物理量",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《能量》",
+     "text": "由於功被定義為力作用一段位移，因此能量總是等同於沿著一定的長度阻擋某作用力的能力",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "对象",
+   "defs": [
+    {
+     "src": "中文维基百科《对象》",
+     "text": "哲學領域中，对象指任何被主體觀察和體驗到的人事物",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "过程",
+   "defs": [
+    {
+     "src": "中文维基百科《过程》",
+     "text": "过程是指一系列活动相互作用並产生一个结果",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "个人",
+   "defs": [
+    {
+     "src": "中文维基百科《個人》",
+     "text": "個人，是具有某些能力或屬性的人類個體，例如理性、道德、意識或自我意識，並且是文化上建立的社會關係形式（例如親屬關係、財產所有權或法律責任）的參與者",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《個人》",
+     "text": "除了人格問題之外，是什麼讓一個人被視為一個人，還有關於個人身份和自我的進一步問題：關於是什麼使任何特定的人成為特定的人而不是另一個人，以及是什麼使一個人成為一個人—儘管有任何干預性變化，但某個時間的人仍與他們在另一時間或將成為同一個人（參見人格同一性）",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "哲学",
+   "defs": [
+    {
+     "src": "中文维基百科《哲学》",
+     "text": "哲學是研究普遍、基本问题的領域，包括存在、知识、价值、理智、心灵、语言、人生、道德等领域 哲学獨特之處在於其思考方式，例如批判性思维、系统化的方法，并以理性论证為基礎 縱觀历史，许多独立的学科如物理学、生物学等自然科学，或法学、政治学、心理学等社会科学，都曾被视作哲学的一部分或其分支 直到后续发展才逐漸被视作今日意义上的独立学科 哲学今日狹义的用法於近代晚期形成，目前主要与形而上、认识论、伦理学子学科相关 除其他主题外，亦涵盖对现实、知识和价值观的理性研究 然而哲學不同于其他理性探究学科，例如经验科学和数学",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "现实",
+   "defs": [
+    {
+     "src": "中文维基百科《現實》",
+     "text": "现实在日常应用时意味着“客观存在的事物”或“合于客观情况的条件”",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《現實》",
+     "text": "现实是所有實際事物或是存在事物的總和，和全然想像虛構的事物相反",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "了解",
+   "defs": [
+    {
+     "src": "中文维基百科《理解》",
+     "text": "理解（Understanding），又称为领会、了解、懂得、思维作用（intellection），是指一种心理过程，与诸如人、情形或讯息之类的某种抽象的或有形的对象相关，藉此一个人能够对其加以思考，并且运用概念对该对象加以适当的处理",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《理解》",
+     "text": "理解某一事物，也就是已经对该事物实现了一定程度的概念化",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "事件",
+   "defs": [
+    {
+     "src": "中文维基百科《事件》",
+     "text": "社会事件：社会中发生的大小事件 事件 (概率论)：概率论中的随机事件 事件 (相對論)：物理学概念 事件 (小説)：大岡昇平的推理小說，曾於1978年改編成日本電影",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "概念",
+   "defs": [
+    {
+     "src": "中文维基百科《概念》",
+     "text": "概念（英語：Concept）是抽象的构想，以為更具體的原則、思想和信念打造基礎",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《概念》",
+     "text": "概念是充当指明实体、事件、关系的范畴／类的实体",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "变化",
+   "defs": [
+    {
+     "src": "中文维基百科《变化》",
+     "text": "变化，改变和流动的性质，作为一个概念有着交错的历史",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《变化》",
+     "text": "在古希腊哲学中，赫拉克利特把变化视为无所不在无所不包的，巴门尼德则基本上否定了变化的存在",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "客观事物",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "认知",
+   "defs": [
+    {
+     "src": "中文维基百科《認知》",
+     "text": "認知（英語：cognition，/kɒɡˈnɪʃ(ə)n/）是指“透過思想、經驗和感官獲得知識和理解的心理行為或過程”",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《認知》",
+     "text": "在不同的背景下從不同的角度分析認知過程，特別是在語言學、音樂學、麻醉學、神經科學、精神病學、心理學、教育、哲學、人類學、生物學、系統學、邏輯學和計算機科學領域",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "认识",
+   "defs": [
+    {
+     "src": "中文维基百科《认识》",
+     "text": "认识（英語：awareness）或自觉、知晓，是指“意识到”事物的一种状态",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "测量",
+   "defs": [
+    {
+     "src": "中文维基百科《測量》",
+     "text": "測量學（英語：surveying），又称测绘学，以地球形状、大小以及地表上各物体的几何形状与空间位置为研究对象的学科",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "运载",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "语言",
+   "defs": [
+    {
+     "src": "中文维基百科《語言》",
+     "text": "语言是由詞彙與語法組成的一套溝通系统，是人類表達事物和想法的主要方式",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《語言》",
+     "text": "人類的語言具有豐富的多樣性，因此語言也是建構文化以及一個人的身分認同的主要成分之一",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "符号",
+   "defs": [
+    {
+     "src": "中文维基百科《象徵符號》",
+     "text": "在一种认知体系中，符号（symbol）又译规约符号、象征符号，是能表达一定事物或概念且具有简化特征的视听形象或表意系统",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《象徵符號》",
+     "text": "所有沟通都借由使用符号来实现，如使用词语、声音、手势、身姿、想法，或是视觉图像、非视觉图像等形式",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "逻辑",
+   "defs": [
+    {
+     "src": "中文维基百科《逻辑》",
+     "text": "逻辑（英語：logic）是研究正確推理的学科，主要分成形式逻辑与非形式逻辑两大分支",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《逻辑》",
+     "text": "当稱作“一套”逻辑时，特指具备证明系统的一套形式体系",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "真理",
+   "defs": [
+    {
+     "src": "中文维基百科《真理》",
+     "text": "真理通常被定义为符合事实或实在的属性",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《真理》",
+     "text": "一些哲学家认为真理概念是基本概念，无法用任何比真理概念本身更容易理解的术语来解释",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "价值",
+   "defs": [
+    {
+     "src": "中文维基百科《价值》",
+     "text": "价值（英語：value）是主体对客体重要性的评价，是价值论（axiology）的核心概念",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《价值》",
+     "text": "价值不是事物本身的物理或心理属性，而是由个体或社会群体赋予客体的特质，它影响主体对该客体的行为和态度",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "时间",
+   "defs": [
+    {
+     "src": "中文维基百科《时间》",
+     "text": "时间是事物存在的连续进程，从过去到现在并将一直延续到未来",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《时间》",
+     "text": "时间测量一直是科学家和技术专家关注的焦点",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "空间",
+   "defs": [
+    {
+     "src": "中文维基百科《空間》",
+     "text": "作為一種抽象觀念，空间是物体和事件存在並有彼此相對關係的客观形式",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《空間》",
+     "text": "传统观念中，物理空间是平坦的，对应数学上的欧几里得空间",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "因果",
+   "defs": [
+    {
+     "src": "中文维基百科《因果》",
+     "text": "因果关系，事件原因与结果的关系 因果關係 (法律)，法律上的因果关系 因果报应，又称業，印度諸宗教普遍的觀念 因果论 (佛教)，佛教論述因緣業報的學說 費司克因果，費司克汽车公司生产的插電混合動力跑車",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "规律",
+   "defs": [
+    {
+     "src": "中文维基百科《规律》",
+     "text": "规律，又叫法则，馬克思主義對此範疇的定義及定性如下：規律是事物、现象和过程内在的、本质的必然的联系，具有客观性和普遍性，不依人的意志为转移，人们不能创造改变和消灭规律，只能认识它，利用它来改造自然界，改造人类社会，并且限制某些规律对人类的破坏作用，是人们进行科学预测，制定实践计划的客观依据",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《规律》",
+     "text": "规律是在某种范围内或某种条件下，事物间的必然本质联系，具有客观性，普遍性，相对性和唯一性",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "结构",
+   "defs": [
+    {
+     "src": "中文维基百科《结构》",
+     "text": "结构是指在一个系统或者材料之中，互相关联元素的排列及组织",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《结构》",
+     "text": "材料结构包括了诸如建筑物、机器在内的人造物体，以及生物、礦物和化学物质在内的天然物质",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "功能",
+   "defs": [],
+   "status": "ok"
+  },
+  {
+   "term": "主体",
+   "defs": [
+    {
+     "src": "中文维基百科《主体》",
+     "text": "在哲學中，主體（英語：subject）是指具有獨特意識和/或獨特個人經歷的存在，或與存在於个体之外的另一個實體（稱為“對象”）有關係的實體 主體是觀察者，客體是被觀察的事物 這個概念在歐陸哲學中尤為重要，在歐陸哲學中，“主體”是關於自我本質的辯論的中心術語 在英美分析哲學傳統中關於主觀經驗的性質的爭論中，主體的性質也是核心 主體和客體之間的明顯區別對應於笛卡爾哲學中思維物（拉丁語：res cogitans）和廣延物（拉丁語：res extensa）之間的區別 他認為思維物（主體性）是心靈的本質，而廣延物（空間的佔有",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "客体",
+   "defs": [
+    {
+     "src": "中文维基百科《客體》",
+     "text": "對於像笛卡爾這樣的現代哲學家來說，意識是一種認知狀態，它包括主體—它永遠不會被懷疑，因為只有它才能懷疑—以及一些可能被認為沒有真實或完全存在或不存在的客體",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《客體》",
+     "text": "一個相關的概念是對象性（英語：objecthood），它是作為客體的狀態",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "实践",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "种子",
+   "defs": [
+    {
+     "src": "中文维基百科《種子》",
+     "text": "种子（seed）在植物学的定义是种子植物的胚珠经传粉受精后长成的结构，是裸子植物、被子植物特有的繁殖体（propagule）",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《種子》",
+     "text": "胚是种子中最主要的部分，萌发后长成新的个体",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "规则",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "真全知闭包",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "真全知闭",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "全知闭包",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "真全知",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "全知闭",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "知闭包",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "真全",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "知闭",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "闭包",
+   "defs": [],
+   "status": "ok"
+  },
+  {
+   "term": "事物",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "百科",
+   "defs": [
+    {
+     "src": "中文维基百科《百科全书》",
+     "text": "百科全书（英语：encyclopedia）是一种介绍人类知识或某一特定领域、学科知识的工具书",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《百科全书》",
+     "text": "百科全书已经存在了2,000年左右，自那时以来，百科全书的语言（用国际性主要语言编写还是用本土语言）、规模（很小还是多卷）、意图（呈现全球还是有限范围的知识）、文化观念（权威、意识形态、说教、功利）、编者群（资格、风格）、读者群（教育程度、背景、兴趣、能力）以及用于制作和分发的技术（手写手稿、少量或大量印刷、互联网制作）已经有了很大的发展",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "项目",
+   "defs": [
+    {
+     "src": "中文维基百科《项目》",
+     "text": "根据项目管理协会（PMI）的定义，项目是\"为创造独特的产品、服务或成果而进行的临时性工作\"",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《项目》",
+     "text": "项目管理知识体系将项目视为不同于日常运营的组织形式，具有明确的开始和结束、独特的目标，以及范围、时间和成本的三重约束",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "客观",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "真全知闭包种",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "全知闭包种子",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "知闭包种子定",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "全知闭包种",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "知闭包种子",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "闭包种子定",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "知闭包种",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "闭包种子",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "包种子定",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "闭包种",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "包种子",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "种子定",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "包种",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "子定",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "百度百科",
+   "defs": [
+    {
+     "src": "中文维基百科《百度百科》",
+     "text": "百度百科是百度公司在线运营的一部半开放式中文网络百科全书，百度搜索引擎的配套产品之一，于2006年4月20日推出测试版，2008年4月21日推出正式版，由注册用户协作编辑",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《百度百科》",
+     "text": "百度官方表示，百度百科在建立一部网络百科全书的同时，亦作为百度为网友提供的信息存储空间",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "百度百",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "度百科",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "百度",
+   "defs": [
+    {
+     "src": "中文维基百科《百度》",
+     "text": "百度公司（簡稱百度，英語：Baidu）是一家主要經營互联网搜索引擎、人工智能与相关技术服務的中国北京市互联网的跨国科技企业，于2000年1月1日由李彦宏、徐勇两人创立于北京中关村",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《百度》",
+     "text": "百度是中国最早的商业化搜索引擎服务商之一，其核心产品为“百度搜索”，并逐步发展出在线广告、知识问答、云计算、自动驾驶、人工智能芯片等业务",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "度百",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "真全知闭包定",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "全知闭包定义",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "全知闭包定",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "知闭包定义",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "知闭包定",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "闭包定义",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "闭包定",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "包定义",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "包定",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "一个",
+   "defs": [
+    {
+     "src": "中文维基百科《1》",
+     "text": "1（一）是最小的正整数，也是继0第二小的自然数",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《1》",
+     "text": "在数学中，1为乘法单位元，即任何数字与1相乘皆等于其本身",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "文维基百科",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "文维基百",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "维基百科",
+   "defs": [
+    {
+     "src": "中文维基百科《维基百科》",
+     "text": "維基百科（英語：Wikipedia，/ˌwɪkɪˈpiːdiə/ 或 /ˌwɪkiˈpiːdiə/）是维基媒体基金会运营的一个多语言的線上百科全書，并以创建和维护作为开放式协同合作项目，特点是自由內容、自由编辑、自由版权 是目前全球網絡上最大且最受大眾歡迎的参考工具书，名列全球二十大最受歡迎的網站，其在搜尋引擎中排名亦較為靠前 維基百科目前由非營利組織維基媒體基金會負責營運 Wikipedia是混成詞，分别取自於網站核心技術「Wiki」以及英文中百科全書之意的「encyclopedia」 截至2023年11月，所有",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "文维基",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "维基百",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "基百科",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "文维",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "维基",
+   "defs": [
+    {
+     "src": "中文维基百科《維基》",
+     "text": "維基一詞出自「Wikipedia」的中文譯名「維基百科」，是維基媒體基金會（英語：Wikimedia Foundation, Inc.）的一個商標，用於所有由維基媒體基金會營運、使用wiki引擎發展的中文站點上",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《維基》",
+     "text": "「維基百科」合起來可引申為網際網路中裝載人類基礎知識的百科全書，是一種採用wiki協作系統技術的線上百科",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "基百",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "质押",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "代币",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "基本",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "确定",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "定性",
+   "defs": [
+    {
+     "src": "中文维基百科《定性分析》",
+     "text": "定性分析的主要任务是确定物质（化合物）的组分，只有确定物质的组成后，才能选择适当的分析方法进行定量分析，如果只是为了检测某种离子或元素是否存在，为分别分析",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《定性分析》",
+     "text": "按照物质种类来分，定性分析分为定性无机分析和定性有机分析",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "包括",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "识论",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "本项目",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "本项",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "领域",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "确定性",
+   "defs": [
+    {
+     "src": "中文维基百科《確定性》",
+     "text": "確定性可一種信念的认识论屬性，即在理性基礎上無可懷疑的屬性",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《確定性》",
+     "text": "認識上的確定性可以定義為若且唯若持某種信念的人在持該信念這一點上不會出錯時，則該信念是確定的",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "本体",
+   "defs": [
+    {
+     "src": "中文维基百科《本體》",
+     "text": "本體（英語：Noumenon，發音： /ˈnuːmɛˌnɒn/），哲學名詞，意指不必用感官去知識到的物體或事件",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "研究",
+   "defs": [
+    {
+     "src": "中文维基百科《研究》",
+     "text": "研究，是采用主動和系統性方式解决问题的過程",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "管理",
+   "defs": [
+    {
+     "src": "中文维基百科《管理学》",
+     "text": "管理学是研究人類管理活動及其应用的学科",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《管理学》",
+     "text": "管理可定义为管理者通过他人或与他人协作，高效率且有效能地完成活动的过程",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "特定",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "能够",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "体论",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "作用",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "各种",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "客观世",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "观世界",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "观世",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "用户",
+   "defs": [
+    {
+     "src": "中文维基百科《用户》",
+     "text": "用户通常指产品或服务的使用者，也可以指",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "平台",
+   "defs": [
+    {
+     "src": "中文维基百科《平台》",
+     "text": "平台（Platform）可能指",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "代币质押",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "代币质",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "币质押",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "币质",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "摘要",
+   "defs": [
+    {
+     "src": "中文维基百科《摘要》",
+     "text": "摘要是指簡潔準確記述重要內容，正確無誤地摘錄出來，不作主觀解釋和評論，使讀者於最短的時間內以掌握內容",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《摘要》",
+     "text": "摘要的主要功用，是要節省讀者的時間，能於短時間內，得知多種資料的大要，並據以決定是否要閱讀原文，為參考工具書的一種",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "一种",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "方面",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "主要",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "透过",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "获得",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "持续",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "决定",
+   "defs": [
+    {
+     "src": "中文维基百科《决定》",
+     "text": "《決定》，1993年4月香港歌手林子祥發行的第三張國語專輯",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "用来",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "内容指",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "指事物",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "容指",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "指事",
+   "defs": [
+    {
+     "src": "中文维基百科《六書》",
+     "text": "六書，具体包括象形、指事、會意、形聲、轉注、假借，是最早的关于汉字构造的系统理论，由《说文解字》的作者、东汉经学家許慎阐发",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "各种事",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "种事",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "项目是一",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "目是一",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "背景",
+   "defs": [
+    {
+     "src": "中文维基百科《背景》",
+     "text": "背景是图像或景象的组成部分，是衬托主体事物（前景）的景物，对事态的起始、发展、变化起重要作用的客观情况",
+     "from": "cloud/zh_wiki_batch"
+    },
+    {
+     "src": "中文维基百科《背景》",
+     "text": "在图像处理中，背景或背景信息是前景以外所有区域的图像，一般位于成像系统焦距之外",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "待办",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "断点",
+   "defs": [
+    {
+     "src": "中文维基百科《断点》",
+     "text": "斷點（英語：Breakpoint）是程序中为了调试而故意停止或者暂停的地方 除錯設定斷點可以讓程式執行到該行程式時停住，藉此觀察程式到斷點位置時，其變數、暫存器、I/O等相關的變數內容，有助于深入了解程式运作的机制，发现、排除程序错误的根源",
+     "from": "cloud/zh_wiki_batch"
+    }
+   ],
+   "status": "ok"
+  },
+  {
+   "term": "支持",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "用户通过质押",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "户通过质押平",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "通过质押平台",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "用户通过质",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "户通过质押",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "通过质押平",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "过质押平台",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "用户通过",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "户通过质",
+   "defs": [],
+   "status": "missing"
+  },
+  {
+   "term": "通过质押",
+   "defs": [],
+   "status": "missing"
+  }
+ ]
+}
