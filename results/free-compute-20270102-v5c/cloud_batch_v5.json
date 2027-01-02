@@ -1,0 +1,406 @@
+{
+  "utc": "2027-01-02T08:17:52Z",
+  "probe_total": 10,
+  "triple_pass": 5,
+  "dual_pass": 7,
+  "triple_names": [
+    "freeai/qwen-coder",
+    "freeai/deepseek-r1",
+    "kilo/lfm-3-1.7b",
+    "kilo/kilo-auto",
+    "kilo/nemotron35"
+  ],
+  "dual_names": [
+    "freeai/qwen-coder",
+    "freeai/deepseek-r1",
+    "kilo/lfm-3-1.7b",
+    "kilo/kilo-auto",
+    "kilo/nemotron35",
+    "apisfreellm/free-ai",
+    "apillmfree/free-ai"
+  ],
+  "probe_sec": 47.352,
+  "checks": [
+    {
+      "name": "freeai/qwen-coder",
+      "base": "https://api.free.ai/v1",
+      "model": "qwen-coder",
+      "q1": {
+        "status": 200,
+        "ms": 720,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 485,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 390,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": true,
+      "dual_pass": true
+    },
+    {
+      "name": "freeai/deepseek-r1",
+      "base": "https://api.free.ai/v1",
+      "model": "deepseek-r1",
+      "q1": {
+        "status": 200,
+        "ms": 1298,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 578,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 929,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": true,
+      "dual_pass": true
+    },
+    {
+      "name": "kilo/particle-1",
+      "base": "https://ai-gateway.kilo.ai/api/v1",
+      "model": "particle-ai/particle-1:free",
+      "q1": {
+        "status": 429,
+        "judge": false,
+        "err": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:f"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "kilo/lfm-3-1.7b",
+      "base": "https://ai-gateway.kilo.ai/api/v1",
+      "model": "liquid/lfm-3-1.7b:free",
+      "q1": {
+        "status": 200,
+        "ms": 2771,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 1187,
+        "judge": true,
+        "reply": "\\boxed{\\frac{1}{6}}"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 4887,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": true,
+      "dual_pass": true
+    },
+    {
+      "name": "kilo/kilo-auto",
+      "base": "https://ai-gateway.kilo.ai/api/v1",
+      "model": "kilo-auto/free",
+      "q1": {
+        "status": 200,
+        "ms": 1210,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 1390,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 1032,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": true,
+      "dual_pass": true
+    },
+    {
+      "name": "kilo/nemotron35",
+      "base": "https://ai-gateway.kilo.ai/api/v1",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "q1": {
+        "status": 200,
+        "ms": 10180,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 3328,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 3946,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": true,
+      "dual_pass": true
+    },
+    {
+      "name": "apisfreellm/free-ai",
+      "base": "https://api.apisfreellm.com/v1",
+      "model": "free-ai",
+      "q1": {
+        "status": 200,
+        "ms": 895,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 511,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 2468,
+        "judge": false,
+        "reply": "12"
+      },
+      "triple_pass": false,
+      "dual_pass": true
+    },
+    {
+      "name": "apillmfree/free-ai",
+      "base": "https://api.apillmfree.com/v1",
+      "model": "free-ai",
+      "q1": {
+        "status": 200,
+        "ms": 932,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 521,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 1519,
+        "judge": false,
+        "reply": "12"
+      },
+      "triple_pass": false,
+      "dual_pass": true
+    },
+    {
+      "name": "blockrun/nemotron-ultra",
+      "base": "https://blockrun.ai/api/v1",
+      "model": "nvidia/nemotron-3-ultra-550b",
+      "q1": {
+        "status": 429,
+        "judge": false,
+        "err": "{\"error\":{\"message\":\"Free model capacity exhausted — retry shortly, or use a paid model (from $0.002"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "blockrun/minimax-m31",
+      "base": "https://blockrun.ai/api/v1",
+      "model": "nvidia/minimax-m3.1-flash",
+      "q1": {
+        "status": 429,
+        "judge": false,
+        "err": "{\"error\":{\"message\":\"Free model capacity exhausted — retry shortly, or use a paid model (from $0.002"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    }
+  ],
+  "batch_total": 20,
+  "batch_ok": 20,
+  "batch_sec": 29.305,
+  "answers": [
+    {
+      "idx": 0,
+      "prompt": "把这句话压缩成不超过12个字的要点：全知信息池通过低优先级守护和热快照把记忆注入开销压到0.2毫秒以内。",
+      "ok": true,
+      "channel": "freeai/qwen-coder",
+      "ms": 708,
+      "reply": "低优先级热快照注入记忆仅0.2ms"
+    },
+    {
+      "idx": 1,
+      "prompt": "把下面文本分类为「算力/减负/账号/其他」之一，只输出类别：GitHub Actions公开仓库标准runner提供免费无限分钟。",
+      "ok": true,
+      "channel": "freeai/deepseek-r1",
+      "ms": 1769,
+      "reply": "算力"
+    },
+    {
+      "idx": 2,
+      "prompt": "把「批量采集与统计报表适合迁移到云端执行」翻译成英文，只给译文。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 1693,
+      "reply": "Batch collection and statistical reporting are suitable for migration to cloud execution."
+    },
+    {
+      "idx": 3,
+      "prompt": "用一句不超过30字的话解释什么是单实例OS级字节锁。",
+      "ok": true,
+      "channel": "apisfreellm/free-ai",
+      "ms": 1292,
+      "reply": "单实例OS级字节锁指在操作系统层面，对单个文件字节范围加锁，确保仅一个进程能访问该字节。"
+    },
+    {
+      "idx": 4,
+      "prompt": "从这段中只提取数字：本机内存28GB，修复前可用1.03GB，修复后可用17.6GB，ffmpeg从507降到0。",
+      "ok": true,
+      "channel": "apisfreellm/free-ai",
+      "ms": 962,
+      "reply": "28, 1.03, 17.6, 507, 0"
+    },
+    {
+      "idx": 5,
+      "prompt": "把「1/3 + 1/6」的结果写成最简分数，只给答案。",
+      "ok": true,
+      "channel": "apisfreellm/free-ai",
+      "ms": 644,
+      "reply": "1/2"
+    },
+    {
+      "idx": 6,
+      "prompt": "列出3个适合上云执行的任务类型，每行一个，不超过6个字。",
+      "ok": true,
+      "channel": "apillmfree/free-ai",
+      "ms": 1182,
+      "reply": "数据备份\n批量处理\n弹性扩容"
+    },
+    {
+      "idx": 7,
+      "prompt": "把下面的JSON补全缺失值并只输出JSON：{\"cpu\":39,\"free_gb\":10.6,\"ffmpeg\":}",
+      "ok": true,
+      "channel": "freeai/qwen-coder",
+      "ms": 615,
+      "reply": "```json\n{\"cpu\":39,\"free_gb\":10.6,\"ffmpeg\":true}\n```"
+    },
+    {
+      "idx": 8,
+      "prompt": "判断这句话是否属实，只回答是或否：Windows上进程退出后，msvcrt文件锁会由系统自动释放。",
+      "ok": true,
+      "channel": "freeai/deepseek-r1",
+      "ms": 4569,
+      "reply": "是"
+    },
+    {
+      "idx": 9,
+      "prompt": "把「云端跑完但本机没收到回执」改写成一句不超过20字的风险描述。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 4392,
+      "reply": "云端完成但本机未收回执，结果不可确认"
+    },
+    {
+      "idx": 10,
+      "prompt": "给出2的10次方，只输出数字。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 685,
+      "reply": "1024"
+    },
+    {
+      "idx": 11,
+      "prompt": "把「采集、转码、汇总」按适合上云的优先级排序，只输出用逗号分隔的原词。",
+      "ok": true,
+      "channel": "apisfreellm/free-ai",
+      "ms": 501,
+      "reply": "采集,转码,汇总"
+    },
+    {
+      "idx": 12,
+      "prompt": "把「429 PROMOTION_MODEL_LIMIT_REACHED」翻译成中文技术含义，不超过15字。",
+      "ok": true,
+      "channel": "apisfreellm/free-ai",
+      "ms": 597,
+      "reply": "促销模型配额已用完"
+    },
+    {
+      "idx": 13,
+      "prompt": "将「信息池、守护、热快照」按启动先后顺序排列，只输出逗号分隔原词。",
+      "ok": true,
+      "channel": "apillmfree/free-ai",
+      "ms": 692,
+      "reply": "信息池,守护,热快照"
+    },
+    {
+      "idx": 14,
+      "prompt": "计算 C(5,2) 的值，只输出数字。",
+      "ok": true,
+      "channel": "freeai/qwen-coder",
+      "ms": 341,
+      "reply": "10"
+    },
+    {
+      "idx": 15,
+      "prompt": "判断：匿名免Key API 是否适合传输账号凭据？只回答是或否。",
+      "ok": true,
+      "channel": "freeai/deepseek-r1",
+      "ms": 2320,
+      "reply": "否"
+    },
+    {
+      "idx": 16,
+      "prompt": "把「减少上下文静态注入可省积分」改写成英文一句，只给译文。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 2699,
+      "reply": "Reducing static context injection can save credits."
+    },
+    {
+      "idx": 17,
+      "prompt": "从「CPU 39.6%，可用 15.10GB，ffmpeg 0，pythonw 45」中提取百分比，只输出数字。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 1183,
+      "reply": "39.6"
+    },
+    {
+      "idx": 18,
+      "prompt": "把「采集/统计/转码/报告」按是否适合上云分成两类，只输出「上云：...；本机：...」。",
+      "ok": true,
+      "channel": "apisfreellm/free-ai",
+      "ms": 1033,
+      "reply": "上云：采集、统计；本机：转码、报告"
+    },
+    {
+      "idx": 19,
+      "prompt": "用不超过10个字概括：GitHub Contents API 相比 git push 的优势。",
+      "ok": true,
+      "channel": "apisfreellm/free-ai",
+      "ms": 761,
+      "reply": "无需本地Git环境"
+    }
+  ],
+  "cpu_task": "sieve_eratosthenes_12M",
+  "prime_count": 788060,
+  "prime_sieve_sha16": "eee2c9617e59bc8e",
+  "compute_sec": 0.062,
+  "note": "v5 cloud proxy: cloud runner executes real user batch inference + CPU sieve with separate egress IP"
+}
