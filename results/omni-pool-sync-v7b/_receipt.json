@@ -1,0 +1,60 @@
+{
+  "id": "omni-pool-sync-v7b",
+  "status": "ok",
+  "started_at": "2027-01-02T08:41:40+00:00",
+  "finished_at": "2027-01-02T08:41:42+00:00",
+  "duration_sec": 1.62,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 4899
+    },
+    {
+      "path": "omni_cards.json",
+      "bytes": 538
+    },
+    {
+      "path": "patch_00.b64",
+      "bytes": 700000
+    },
+    {
+      "path": "patch_01.b64",
+      "bytes": 700000
+    },
+    {
+      "path": "patch_02.b64",
+      "bytes": 700000
+    },
+    {
+      "path": "patch_03.b64",
+      "bytes": 700000
+    },
+    {
+      "path": "patch_04.b64",
+      "bytes": 700000
+    },
+    {
+      "path": "patch_05.b64",
+      "bytes": 651708
+    },
+    {
+      "path": "pool_memory.sqlite",
+      "bytes": 17182720
+    },
+    {
+      "path": "pool_sync_v7.json",
+      "bytes": 678
+    }
+  ],
+  "stdout_tail": "DOWNLOADED 3143431 0d731a0c06d3c506\nTABLES [('cards', 18949), ('feedback_log', 68), ('t', 0)]\nPOOL_CLOUD_SYNC_BLOCKED HTTP Error 403: Forbidden PATCH_PARTS 6 SHA256 fc71c22cfc4351b6ecb58159d33b9bddf413413c81ccf559ed413ee5d3bda2f8\n",
+  "exit_code": 0
+}
