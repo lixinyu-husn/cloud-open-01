@@ -1,0 +1,21 @@
+{
+  "job": "free-compute-20270102-v4",
+  "utc": "2027-01-02T07:59:32Z",
+  "probe_total": 14,
+  "dual_pass": 6,
+  "single_pass": 11,
+  "dual_names": [
+    "freeai/deepseek-r1",
+    "kilo/particle-1",
+    "kilo/lfm-3-1.7b",
+    "kilo/kilo-auto",
+    "kilo/nemotron35",
+    "apillmfree/free-ai"
+  ],
+  "probe_sec": 8.782,
+  "cpu_task": "sieve_eratosthenes_8M",
+  "prime_count": 539777,
+  "prime_sieve_sha16": "faaf1840b1ea2446",
+  "compute_sec": 0.075,
+  "note": "cloud runner egress IP differs from local; cross-IP keyless availability check + CPU offload"
+}
