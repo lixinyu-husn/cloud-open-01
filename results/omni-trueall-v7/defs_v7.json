@@ -1,0 +1,2156 @@
+{
+ "utc": "2027-01-02T08:37:24Z",
+ "total": 158,
+ "closed": 155,
+ "open": [
+  "客观世界",
+  "客观事物",
+  "学家"
+ ],
+ "defs": 271,
+ "sec": 12.9,
+ "rows": [
+  {
+   "term": "全知",
+   "defs": [
+    {
+     "src": "中文维基百科《全知》",
+     "text": "全知（英語：omniscience，/ɒmˈnɪʃəns/）",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "信息",
+   "defs": [
+    {
+     "src": "中文维基百科《信息》",
+     "text": "信息（英語：information）是一项抽象的概念，指可被传达之事物",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《信息》",
+     "text": "任何不完全是随机的自然过程以及任何媒介中可观察的模式都可以说传达了某种数量的信息",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "全部",
+   "defs": [
+    {
+     "src": "中文维基百科《全部 (Beyond精選專輯)》",
+     "text": "《全部》是滾石替beyond發行的精選集",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "定义",
+   "defs": [
+    {
+     "src": "中文维基百科《定义》",
+     "text": "定义是人为订定的，是用以规范词语或概念的陈述，属于一种规定，并非推理的结论",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "解释",
+   "defs": [
+    {
+     "src": "中文维基百科《解釋》",
+     "text": "解釋是一組陳述，通常用來描述一組事實，闡明這些事實的原因、背景和後果",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《解釋》",
+     "text": "在哲學中，解釋是一組陳述，它使對象、事件或事態的存在或發生變得可理解",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "含义",
+   "defs": [
+    {
+     "src": "Wikidata Q661062 (en: connotation)",
+     "text": "connotation (含义): implicit association that a word or phrase carries, often cultural or emotional, in addition to its explicit or literal meaning",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q7750820 (en: The Meaning of Meaning)",
+     "text": "The Meaning of Meaning (含义): book by Charles Kay Ogden and I. A. Richards",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "知识",
+   "defs": [
+    {
+     "src": "中文维基百科《知识》",
+     "text": "知识是对某个主题「認知」與「識別」的行為藉以确信的认识，并且这些认识拥有潜在的能力为特定目的而使用",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《知识》",
+     "text": "认知事物的能力是哲学中充满争议的中心议题之一，并且拥有它自己的分支—知识论",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "不确定性",
+   "defs": [
+    {
+     "src": "中文维基百科《不确定性》",
+     "text": "不确定性（英語：uncertainty，incertitude）或不确定度，是指涉及不完美或未知信息的情境",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《不确定性》",
+     "text": "在计量学中，不确定性是表征测量结果分散性的参数，也是描述未定误差特征的量值，一般用可能发生的概率或区间表示",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "熵",
+   "defs": [
+    {
+     "src": "中文维基百科《熵》",
+     "text": "熵（shāng）（Entropy）是一種測量在動力學方面不能做功的能量總數，也就是當總體的熵增加，其做功能力也下降，熵的量度正是能量退化的指標",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《熵》",
+     "text": "熵亦被用於計算一個系統中的失序現象，也就是計算該系統混亂的程度",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "数据",
+   "defs": [
+    {
+     "src": "中文维基百科《数据》",
+     "text": "数据（英語：data，台湾作资料），是透过观测得到的数字性的特征或信息",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《数据》",
+     "text": "更专业地说，数据是一组关于一个或多个人或对象的定性或定量变量",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "信号",
+   "defs": [
+    {
+     "src": "中文维基百科《信号》",
+     "text": "訊號（英語：signal）或讯号，可指",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "载体",
+   "defs": [
+    {
+     "src": "中文维基百科《载体》",
+     "text": "载体指物质、訊息和文化等的运载物",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《载体》",
+     "text": "载体 (化学)：化学术语，指在化学反应过程中的催化剂或中间生成物",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "客观世界",
+   "defs": []
+  },
+  {
+   "term": "状态",
+   "defs": [
+    {
+     "src": "中文维基百科《状态》",
+     "text": "物理系统的状态亦可於状态空间中描述",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "运动",
+   "defs": [
+    {
+     "src": "中文维基百科《体育运动》",
+     "text": "体育运动或运动競技是通过身体锻炼、训练、竞技比赛等方式达到增强体质，提高技术，丰富文化生活为目的之社会活动，包括所有形式的竞技身體活動或游戏",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《体育运动》",
+     "text": "体育运动是对于所有有组织或无组织参与，通过使用、维持或改进体能，为参与者提供娱乐的竞技性身体运动的总称",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "决策",
+   "defs": [
+    {
+     "src": "中文维基百科《决策》",
+     "text": "每个决策过程都会以产生最终决定、选取最终选择为目标",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "能力",
+   "defs": [
+    {
+     "src": "Wikidata Q1347367 (en: aptitude)",
+     "text": "aptitude (能力): ability to perform an action or fulfill a role",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q2015382 (en: competence)",
+     "text": "competence (能力): set of demonstrable characteristics and skills that enable, and improve the efficiency or performance of a job",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "存在",
+   "defs": [
+    {
+     "src": "中文维基百科《存在》",
+     "text": "存在指具有客觀现实的状态，與不存在相對",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《存在》",
+     "text": "存在常與本质互相對照：实体之本質指其基本特徵或性質，即使不知道該实体是否存在，也能理解其本質",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "视角",
+   "defs": [
+    {
+     "src": "中文维基百科《視角》",
+     "text": "在攝影學中，視角（英語：angle of view）是在一般環境中，相機可以接收影像的角度範圍",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《視角》",
+     "text": "需要注意的是，視角與成像範圍（angle of coverage）不同",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "知道",
+   "defs": [
+    {
+     "src": "Wikidata Q45431421 (en: Ye Weidao)",
+     "text": "Ye Weidao (知道): Yuan dynasty person CBDB = 38282",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q45457448 (en: Lu Jiayou)",
+     "text": "Lu Jiayou (知道): Tang dynasty person CBDB = 145363",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "内容",
+   "defs": [
+    {
+     "src": "中文维基百科《内容》",
+     "text": "内容（Content）可以指",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "消息",
+   "defs": [
+    {
+     "src": "中文维基百科《訊息》",
+     "text": "消息（法語：Message，港澳台作讯息）是一段獨立的溝通內容，由傳送者傳達給一個或多個對象，並期望他們充分接收",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《訊息》",
+     "text": "訊息可以用不同的方式傳達，包括信差、電報及電子匯流排",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "意义",
+   "defs": [
+    {
+     "src": "Wikidata Q183046 (zh描述)",
+     "text": "意义：發出訊息者想要表示或傳達的理念，或接收者由該語境所推斷的結果",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q183046 (en: meaning)",
+     "text": "meaning (意义): what the source or sender expresses, communicates, or conveys in their message to the observer or receiver, and what the receiver infers from the current context, for a word, phrase, sentence, or other particular linguistic form",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "语义",
+   "defs": [
+    {
+     "src": "中文维基百科《语义学》",
+     "text": "语义（semanteme）是语言单位本身具有的意义，其强调客观存在意义，意义应唯一，属语言意义",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《语义学》",
+     "text": "虽然各个学科之间对语义学的研究有一定的共同性，但是具体的研究方法和内容大相径庭",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "本体论",
+   "defs": [
+    {
+     "src": "中文维基百科《本体论 (哲学)》",
+     "text": "本体论（英語：Ontology），或译存在论、存有论等，是哲学的一个分支，研究存在、存有、生成和现实等概念",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《本体论 (哲学)》",
+     "text": "本体论有时被称为存有科学（英語：science of being），属于哲学的主要分支形而上学",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "认识论",
+   "defs": [
+    {
+     "src": "中文维基百科《认识论》",
+     "text": "认识论专业领域提出的问题包括：“人们如何建立与知识相关问题的形式模型？（形式认识论）”、“不同种类知识变化的历史条件是什么？（历史认识论）”、“认识论探究的方法、目的和主题是什么？（元认识论）”，以及 “人们是如何共同认识的？（社會認識論）”等",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "物质",
+   "defs": [
+    {
+     "src": "中文维基百科《物质》",
+     "text": "在物理科学中，物质是指具有质量，拥有体积并占据空间的物体",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《物质》",
+     "text": "物质通常包括原子或原子构成的任何事物，以及任何既有静止质量又有体积的粒子或这些粒子的组合",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "意识",
+   "defs": [
+    {
+     "src": "中文维基百科《意识》",
+     "text": "进一步的解释，意识是机体对周围环境及自身的认知能力和觉察能力，也是大脑高级神经中枢功能活动的综合表现或状况，具有“感觉体验”（视、听、体感觉等）和“非感觉体验”（意志、情绪、记忆和思维等）等多种要素",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《意识》",
+     "text": "一般说来，意识包含知觉（意识包括了知觉、记忆、思考、情感等多个方面），但在某些特定条件下，知觉过程可能以“无意识知觉”的形式发生，即不伴随明确的意识体验",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "宇宙",
+   "defs": [
+    {
+     "src": "中文维基百科《宇宙》",
+     "text": "宇宙（英語：universe，拉丁語：universum）包括所有的空間、時間及其內容",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《宇宙》",
+     "text": "今天，宇宙已經膨脹到只有部分範圍可被人類觀測，即所謂的可觀測宇宙，其直徑大約為930億光年，而整個宇宙的空間大小（如果有的話）仍然未知",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "一切",
+   "defs": [
+    {
+     "src": "Wikidata Q29057412 (zh描述)",
+     "text": "一切：2017年的電子遊戲",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q29057412 (en: Everything)",
+     "text": "Everything (一切): 2017 video game",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "形式",
+   "defs": [
+    {
+     "src": "中文维基百科《形式》",
+     "text": "代数形式，數學上的某類函數，简称“形式”，如",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "物理",
+   "defs": [
+    {
+     "src": "中文维基百科《物理学》",
+     "text": "物理學或物理（英語：physics）是研究物質、能量的本質與性質的自然科學",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《物理学》",
+     "text": "由於物質與能量是所有科學研究的必須涉及的基本要素，所以物理學是自然科學中最基礎的學科之一",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "系统",
+   "defs": [
+    {
+     "src": "中文维基百科《系統》",
+     "text": "系统（英語：system）泛指由一群有关联的个体组成，根据某种规则运作，能完成个别元件不能单独完成的工作的群体",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《系統》",
+     "text": "系统具有若干共同的属性和特征，包括结构、功能、行为和互联性",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "世界",
+   "defs": [
+    {
+     "src": "中文维基百科《世界》",
+     "text": "世界（英語：world）一詞通常作为指容纳所有事务的总空间的代稱，指现实的整体，但不同领域和流派对世界的本质概念理解不尽相同",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《世界》",
+     "text": "在这个意义上，世界历史是指整个人类历史",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "能量",
+   "defs": [
+    {
+     "src": "中文维基百科《能量》",
+     "text": "能量（英語：energy，詞源古希臘語：ἐνέργεια，羅馬化：energeia，意为「活動、操作」）在物理學中是一個間接觀察到的物理量",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《能量》",
+     "text": "由於功被定義為力作用一段位移，因此能量總是等同於沿著一定的長度阻擋某作用力的能力",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "对象",
+   "defs": [
+    {
+     "src": "中文维基百科《对象》",
+     "text": "哲學領域中，对象指任何被主體觀察和體驗到的人事物",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "过程",
+   "defs": [
+    {
+     "src": "中文维基百科《过程》",
+     "text": "过程是指一系列活动相互作用並产生一个结果",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "个人",
+   "defs": [
+    {
+     "src": "中文维基百科《個人》",
+     "text": "個人，是具有某些能力或屬性的人類個體，例如理性、道德、意識或自我意識，並且是文化上建立的社會關係形式（例如親屬關係、財產所有權或法律責任）的參與者",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《個人》",
+     "text": "除了人格問題之外，是什麼讓一個人被視為一個人，還有關於個人身份和自我的進一步問題：關於是什麼使任何特定的人成為特定的人而不是另一個人，以及是什麼使一個人成為一個人—儘管有任何干預性變化，但某個時間的人仍與他們在另一時間或將成為同一個人（參見人格同一性）",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "哲学",
+   "defs": [
+    {
+     "src": "中文维基百科《哲学》",
+     "text": "哲學是研究普遍、基本问题的領域，包括存在、知识、价值、理智、心灵、语言、人生、道德等领域 哲学獨特之處在於其思考方式，例如批判性思维、系统化的方法，并以理性论证為基礎 縱觀历史，许多独立的学科如物理学、生物学等自然科学，或法学、政治学、心理学等社会科学，都曾被视作哲学的一部分或其分支 直到后续发展才逐漸被视作今日意义上的独立学科 哲学今日狹义的用法於近代晚期形成，目前主要与形而上、认识论、伦理学子学科相关 除其他主题外，亦涵盖对现实、知识和价值观的理性研究 然而哲學不同于其他理性探究学科，例如经",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "现实",
+   "defs": [
+    {
+     "src": "中文维基百科《現實》",
+     "text": "现实在日常应用时意味着“客观存在的事物”或“合于客观情况的条件”",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《現實》",
+     "text": "现实是所有實際事物或是存在事物的總和，和全然想像虛構的事物相反",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "了解",
+   "defs": [
+    {
+     "src": "中文维基百科《理解》",
+     "text": "理解（Understanding），又称为领会、了解、懂得、思维作用（intellection），是指一种心理过程，与诸如人、情形或讯息之类的某种抽象的或有形的对象相关，藉此一个人能够对其加以思考，并且运用概念对该对象加以适当的处理",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《理解》",
+     "text": "理解某一事物，也就是已经对该事物实现了一定程度的概念化",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "事件",
+   "defs": [
+    {
+     "src": "中文维基百科《事件》",
+     "text": "事件：历史中发生的事件 社会事件：社会中发生的大小事件 事件 (概率论)：概率论中的随机事件 事件 (相對論)：物理学概念 事件 (粒子物理學) 事件 (小説)：大岡昇平的推理小說，曾於1978年改編成日本電影",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "概念",
+   "defs": [
+    {
+     "src": "中文维基百科《概念》",
+     "text": "概念（英語：Concept）是抽象的构想，以為更具體的原則、思想和信念打造基礎",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《概念》",
+     "text": "概念是充当指明实体、事件、关系的范畴／类的实体",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "变化",
+   "defs": [
+    {
+     "src": "中文维基百科《变化》",
+     "text": "变化，改变和流动的性质，作为一个概念有着交错的历史",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《变化》",
+     "text": "在古希腊哲学中，赫拉克利特把变化视为无所不在无所不包的，巴门尼德则基本上否定了变化的存在",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "客观事物",
+   "defs": []
+  },
+  {
+   "term": "认知",
+   "defs": [
+    {
+     "src": "中文维基百科《認知》",
+     "text": "認知（英語：cognition，/kɒɡˈnɪʃ(ə)n/）是指“透過思想、經驗和感官獲得知識和理解的心理行為或過程”",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《認知》",
+     "text": "在不同的背景下從不同的角度分析認知過程，特別是在語言學、音樂學、麻醉學、神經科學、精神病學、心理學、教育、哲學、人類學、生物學、系統學、邏輯學和計算機科學領域",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "认识",
+   "defs": [
+    {
+     "src": "中文维基百科《认识》",
+     "text": "认识（英語：awareness）或自觉、知晓，是指“意识到”事物的一种状态",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "测量",
+   "defs": [
+    {
+     "src": "中文维基百科《測量》",
+     "text": "測量學（英語：surveying），又称测绘学，以地球形状、大小以及地表上各物体的几何形状与空间位置为研究对象的学科",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "运载",
+   "defs": [
+    {
+     "src": "Wikidata Q697175 (en: launch vehicle)",
+     "text": "launch vehicle (运载): rocket used to carry payload into outer space",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q427389 (en: genetic vector)",
+     "text": "genetic vector (运载): DNA molecule used as a vehicle to artificially carry foreign genetic material into another cell",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "语言",
+   "defs": [
+    {
+     "src": "中文维基百科《語言》",
+     "text": "语言是由詞彙與語法組成的一套溝通系统，是人類表達事物和想法的主要方式",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《語言》",
+     "text": "人類的語言具有豐富的多樣性，因此語言也是建構文化以及一個人的身分認同的主要成分之一",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "符号",
+   "defs": [
+    {
+     "src": "中文维基百科《象徵符號》",
+     "text": "在一种认知体系中，符号（symbol）又译规约符号、象征符号，是能表达一定事物或概念且具有简化特征的视听形象或表意系统",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《象徵符號》",
+     "text": "所有沟通都借由使用符号来实现，如使用词语、声音、手势、身姿、想法，或是视觉图像、非视觉图像等形式",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "逻辑",
+   "defs": [
+    {
+     "src": "中文维基百科《逻辑》",
+     "text": "逻辑（英語：logic）是研究正確推理的学科，主要分成形式逻辑与非形式逻辑两大分支",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《逻辑》",
+     "text": "前者通过形式语言研究推论有效與否以及逻辑真理，探討結論如何僅靠论证结构導出",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "真理",
+   "defs": [
+    {
+     "src": "中文维基百科《真理》",
+     "text": "真理通常被定义为符合事实或实在的属性",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《真理》",
+     "text": "真理通常被认为是错误陈述的反面",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "价值",
+   "defs": [
+    {
+     "src": "中文维基百科《价值》",
+     "text": "价值（英語：value）是主体对客体重要性的评价，是价值论（axiology）的核心概念",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《价值》",
+     "text": "价值不是事物本身的物理或心理属性，而是由个体或社会群体赋予客体的特质，它影响主体对该客体的行为和态度",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "时间",
+   "defs": [
+    {
+     "src": "中文维基百科《时间》",
+     "text": "时间是事物存在的连续进程，从过去到现在并将一直延续到未来",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《时间》",
+     "text": "时间测量一直是科学家和技术专家关注的焦点",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "空间",
+   "defs": [
+    {
+     "src": "中文维基百科《空間》",
+     "text": "作為一種抽象觀念，空间是物体和事件存在並有彼此相對關係的客观形式",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《空間》",
+     "text": "空間的存在是運動構成的基本條件",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "因果",
+   "defs": [
+    {
+     "src": "中文维基百科《因果》",
+     "text": "因果关系，事件原因与结果的关系 因果關係 (法律)，法律上的因果关系 因果报应，又称業，印度諸宗教普遍的觀念 因果论 (佛教)，佛教論述因緣業報的學說 費司克因果，費司克汽车公司生产的插電混合動力跑車",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "规律",
+   "defs": [
+    {
+     "src": "中文维基百科《规律》",
+     "text": "规律，又叫法则，馬克思主義對此範疇的定義及定性如下：規律是事物、现象和过程内在的、本质的必然的联系，具有客观性和普遍性，不依人的意志为转移，人们不能创造改变和消灭规律，只能认识它，利用它来改造自然界，改造人类社会，并且限制某些规律对人类的破坏作用，是人们进行科学预测，制定实践计划的客观依据",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《规律》",
+     "text": "规律是在某种范围内或某种条件下，事物间的必然本质联系，具有客观性，普遍性，相对性和唯一性",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "结构",
+   "defs": [
+    {
+     "src": "中文维基百科《结构》",
+     "text": "结构是指在一个系统或者材料之中，互相关联元素的排列及组织",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《结构》",
+     "text": "材料结构包括了诸如建筑物、机器在内的人造物体，以及生物、礦物和化学物质在内的天然物质",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "功能",
+   "defs": [
+    {
+     "src": "Wikidata Q1474521 (zh描述)",
+     "text": "功能：組織內部的責任，組織理論中的術語",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q1474521 (en: function)",
+     "text": "function (功能): responsibility within an organization; term in organizational theory",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "主体",
+   "defs": [
+    {
+     "src": "中文维基百科《主体》",
+     "text": "在哲學中，主體（英語：subject）是指具有獨特意識和/或獨特個人經歷的存在，或與存在於个体之外的另一個實體（稱為“對象”）有關係的實體 主體是觀察者，客體是被觀察的事物 這個概念在歐陸哲學中尤為重要，在歐陸哲學中，“主體”是關於自我本質的辯論的中心術語 在英美分析哲學傳統中關於主觀經驗的性質的爭論中，主體的性質也是核心 主體和客體之間的明顯區別對應於笛卡爾哲學中思維物（拉丁語：res cogitans）和廣延物（拉丁語：res extensa）之間的區別 他認為思維物（主體性）是心靈的本質，",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "客体",
+   "defs": [
+    {
+     "src": "中文维基百科《客體》",
+     "text": "主體是觀察者，客體是被觀察的事物",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《客體》",
+     "text": "對於像笛卡爾這樣的現代哲學家來說，意識是一種認知狀態，它包括主體—它永遠不會被懷疑，因為只有它才能懷疑—以及一些可能被認為沒有真實或完全存在或不存在的客體",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "实践",
+   "defs": [
+    {
+     "src": "Wikidata Q451967 (en: intentional human activity)",
+     "text": "intentional human activity (实践): human activity driven by purposeful motives",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q10354783 (en: practice)",
+     "text": "practice (实践): manifesting theory into physical action",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "规则",
+   "defs": [
+    {
+     "src": "Wikidata Q1151067 (zh描述)",
+     "text": "规则：规定，包括法律、法规、指令、指导方针和社会习俗；执行任何操作的确定方法",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q1151067 (en: rule)",
+     "text": "rule (规则): prescription, including laws, regulations, instructions, guidelines, and social conventions; determinate method for performing any operation",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "事物",
+   "defs": [
+    {
+     "src": "Wikidata Q488383 (zh描述)",
+     "text": "事物：哲學上通常用來描述與主體（subject）相對的概念",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q488383 (en: object)",
+     "text": "object (事物): anything that may be observed or acted upon by a subject",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "客观",
+   "defs": [
+    {
+     "src": "Wikidata Q9510 (zh描述)",
+     "text": "客观：所有真实存在之物的总和或集合",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q9510 (en: reality)",
+     "text": "reality (客观): sum or aggregate of all that is real or existent",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "全知者",
+   "defs": [
+    {
+     "src": "中文维基百科《全知》",
+     "text": "全知（英語：omniscience，/ɒmˈnɪʃəns/）",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "神圣",
+   "defs": [
+    {
+     "src": "中文维基百科《神聖》",
+     "text": "在宗教中，神聖（英語：sanctity）是指某個人或某個事物，具備某些超越凡俗的特質，特別是具備與神有關的特質",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "叙事",
+   "defs": [
+    {
+     "src": "中文维基百科《叙事》",
+     "text": "敘述（英語：narration）、是以書面或口頭評論的形式，向觀眾傳達故事的方式 敘事由敘述者（英語：narrator）傳達：即故事創作者所設計用以向觀眾提供資訊的特定人物，或非特定的文學聲音，特別是關於情節（一連串事件）的資訊 所有書面故事（如小說、短篇小說、詩歌、回憶錄等）都需要敘事，以完整呈現故事 至於其他敘事形式，如電影、戲劇、電視節目與電子遊戲，則不一定需要敘事，因故事可以透過角色間的對話或視覺動作來傳達",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "词源",
+   "defs": [
+    {
+     "src": "中文维基百科《词源》",
+     "text": "词源 (张炎)，中國古籍 词源 (圣依西多禄)，中世纪圣依西多禄编写的百科全书",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "属性",
+   "defs": [
+    {
+     "src": "中文维基百科《属性》",
+     "text": "属性（property）或赋性（attribute），是一事物和他事物发生联系时表现出来的，构成实体本质，且不能离开实体独立存在的质",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《属性》",
+     "text": "经院哲学的经典，如亚里士多德系谱哲学中的术语：人的属性的本质是属于，我们一起构成本质属性...，相对的，属性本质并不属于个体所有，而称拥有的这一特点",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "范围",
+   "defs": [
+    {
+     "src": "Wikidata Q112036270 (zh描述)",
+     "text": "范围：属性的一个属性，用于指定该属性可以使用的值类型",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q112036270 (en: range)",
+     "text": "range (范围): property of a property that specifies what types of values can be used on that property",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "总和",
+   "defs": [
+    {
+     "src": "Wikidata Q218005 (zh描述)",
+     "text": "总和：对一系列数字进行加法运算",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q218005 (en: sum)",
+     "text": "sum (总和): addition of a sequence of numbers",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "集合",
+   "defs": [
+    {
+     "src": "中文维基百科《集合》",
+     "text": "集合 (数学)，数学中集合论的研究对象",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《集合》",
+     "text": "集合 (音乐)，與數學的集合類似，是各種元素組成的整體，尤其是音高或音級集合",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "全集",
+   "defs": [
+    {
+     "src": "中文维基百科《全集》",
+     "text": "数学上，特别是在集合论和数学基础的应用中，全类（Universe，若是集合，则稱作全集）是一个（在某种程度上）包含了所有的研究对象和集合的类",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "量词",
+   "defs": [
+    {
+     "src": "中文维基百科《量词》",
+     "text": "量詞（英語：measure word）又称分類詞（classifier）、单位词，是词的一种分类，用来区分由可数名词指代的不同事物 分类词常用于名词计数或特指的情况（例如与数词或指示词连用的时候），例如汉语中“三个人”的“个”，“两头牛”的“头” 分类词不应与名词类别混淆，后者通常不是根据词的含义分类，而是根据诸如词法来分类",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "悖论",
+   "defs": [
+    {
+     "src": "中文维基百科《悖论》",
+     "text": "通常从逻辑上无法判断是非的称悖论，似非而是称佯谬",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《悖论》",
+     "text": "有时候违背直觉的正确论断也称为悖论",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "本体",
+   "defs": [
+    {
+     "src": "中文维基百科《本體》",
+     "text": "本體（英語：Noumenon，發音： /ˈnuːmɛˌnɒn/），哲學名詞，意指不必用感官去知識到的物體或事件",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "媒介",
+   "defs": [
+    {
+     "src": "中文维基百科《媒介》",
+     "text": "媒介或媒体是传播渠道、手段或工具，也是将传播过程中的各种因素相互连接起来的纽带",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "传播",
+   "defs": [
+    {
+     "src": "中文维基百科《传播》",
+     "text": "传播（Communication，来源于拉丁语中的commūnicāre，意为「分享」）是人们通过符号、訊号，传递、接收与反馈訊號的活动",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "百科",
+   "defs": [
+    {
+     "src": "中文维基百科《百科全书》",
+     "text": "百科全书（英语：encyclopedia）是一种介绍人类知识或某一特定领域、学科知识的工具书",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《百科全书》",
+     "text": "百科全书已经存在了2,000年左右，自那时以来，百科全书的语言（用国际性主要语言编写还是用本土语言）、规模（很小还是多卷）、意图（呈现全球还是有限范围的知识）、文化观念（权威、意识形态、说教、功利）、编者群（资格、风格）、读者群（教育程度、背景、兴趣、能力）以及用于制作和分发的技术（手写手稿、少量或大量印刷、互联网制作）已经有了很大的发展",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "百度",
+   "defs": [
+    {
+     "src": "中文维基百科《百度》",
+     "text": "百度公司（簡稱百度，英語：Baidu）是一家主要經營互联网搜索引擎、人工智能与相关技术服務的中国北京市互联网的跨国科技企业，于2000年1月1日由李彦宏、徐勇两人创立于北京中关村",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《百度》",
+     "text": "百度是中国最早的商业化搜索引擎服务商之一，其核心产品为“百度搜索”，并逐步发展出在线广告、知识问答、云计算、自动驾驶、人工智能芯片等业务",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "管理",
+   "defs": [
+    {
+     "src": "中文维基百科《管理学》",
+     "text": "管理学是研究人類管理活動及其应用的学科",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《管理学》",
+     "text": "管理可定义为管理者通过他人或与他人协作，高效率且有效能地完成活动的过程",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "项目",
+   "defs": [
+    {
+     "src": "中文维基百科《项目》",
+     "text": "「独特」意味着项目的最终結果不重複",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《项目》",
+     "text": "根据项目管理协会（PMI）的定义，项目是\"为创造独特的产品、服务或成果而进行的临时性工作\"",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "研究",
+   "defs": [
+    {
+     "src": "中文维基百科《研究》",
+     "text": "研究，是采用主動和系統性方式解决问题的過程",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "领域",
+   "defs": [
+    {
+     "src": "Wikidata Q917215 (en: territory)",
+     "text": "territory (领域): area a wild animal consistently inhabits, patrols, and possibly defends",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q2309611 (en: Sphere)",
+     "text": "Sphere (领域): global movement and organisation to improve the quality of humanitarian assistance",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "哲學",
+   "defs": [
+    {
+     "src": "中文维基百科《哲学》",
+     "text": "哲學是研究普遍、基本问题的領域，包括存在、知识、价值、理智、心灵、语言、人生、道德等领域",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "分析",
+   "defs": [
+    {
+     "src": "中文维基百科《分析》",
+     "text": "分析（英語：Analysis，源自古希臘語 ἀνάλυσις）是將複雜的主題或內容分解成更小的部分以便更好地理解它的過程",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《分析》",
+     "text": "自亞里士多德（約公元4世紀）之前，該技術就已應用於數學和邏輯研究，儘管作為形式概念的分析是一個相對較新的發展",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "背景",
+   "defs": [
+    {
+     "src": "中文维基百科《背景》",
+     "text": "背景是图像或景象的组成部分，是衬托主体事物（前景）的景物，对事态的起始、发展、变化起重要作用的客观情况",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《背景》",
+     "text": "在舞台上，背景是舞台背面的布景",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "科学",
+   "defs": [
+    {
+     "src": "中文维基百科《科学》",
+     "text": "科学不在於寻求绝对无误的真理，而是在现有基础上，以科學方法不斷嘗試揭露和確認客觀世界的運作法則和原理等",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《科学》",
+     "text": "科学原仅指对自然现象之规律的探索、总结，但人文学科也越来越多地被冠以“科学”之名",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "学科",
+   "defs": [
+    {
+     "src": "中文维基百科《学术领域大纲》",
+     "text": "学术领域大纲（outline of academic disciplines）是一个学科列表",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《学术领域大纲》",
+     "text": "学术领域（academic field）、学术学科（academic discipline）、研究领域（field of study）或学科（subject）是知识的一个分支，其作为高等教育的一部分以行教学和研究",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "社会",
+   "defs": [
+    {
+     "src": "中文维基百科《社会》",
+     "text": "社會是由持續互動的個體構成的群体，也可以指生活在同一领土的大型社会团体",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《社会》",
+     "text": "它的主要特點在於具共同文化和制度背景之個體的互動（社会关系）——因此一個特定社會可以說是上述關係及其參與者的總和",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "代币",
+   "defs": [
+    {
+     "src": "Wikidata Q751944 (zh描述)",
+     "text": "代币：作为替代货币使用的硬币状物体",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q751944 (en: token coin)",
+     "text": "token coin (代币): physical coin-like object used instead of coins",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "個人",
+   "defs": [
+    {
+     "src": "中文维基百科《個人》",
+     "text": "個人，是具有某些能力或屬性的人類個體，例如理性、道德、意識或自我意識，並且是文化上建立的社會關係形式（例如親屬關係、財產所有權或法律責任）的參與者",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《個人》",
+     "text": "除了人格問題之外，是什麼讓一個人被視為一個人，還有關於個人身份和自我的進一步問題：關於是什麼使任何特定的人成為特定的人而不是另一個人，以及是什麼使一個人成為一個人—儘管有任何干預性變化，但某個時間的人仍與他們在另一時間或將成為同一個人（參見人格同一性）",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "人類",
+   "defs": [
+    {
+     "src": "中文维基百科《人》",
+     "text": "英語：Humans），又稱人類，是灵长目下现存数量最多，分佈範圍最廣的物种",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《人》",
+     "text": "人類是雜食性動物，能夠攝取多種源自動物和植物的物質，並懂得用火烹煮食材",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "理学",
+   "defs": [
+    {
+     "src": "中文维基百科《理学》",
+     "text": "程朱理学，是宋明理學的一派，有時簡稱為理學，與心學相對",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "处理",
+   "defs": [
+    {
+     "src": "Wikidata Q1466064 (en: processor)",
+     "text": "processor (处理): electrical component for processing data",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q272683 (en: instruction set architecture)",
+     "text": "instruction set architecture (处理): set of abstract symbols (called instructions) which identify and describe operations in a computer program to a computer processor",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "描述",
+   "defs": [
+    {
+     "src": "中文维基百科《描寫文》",
+     "text": "描寫文（英語：description / descriptive writing）是指描寫物件或人物的文章",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《描寫文》",
+     "text": "描寫或描述是指通过语言生动再现某一场所、物体、个体、群体或其他实体的形象",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "历史",
+   "defs": [
+    {
+     "src": "中文维基百科《历史》",
+     "text": "作为一门学科，历史分析和解释证据，构建关于发生的事情的叙述并解释其发生的原因，主要关注人类历史",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《历史》",
+     "text": "一些理论家将历史归类为社会科学，而另一些人则将其视为人文学科的一部分或认为它是一门混合学科",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "拉丁",
+   "defs": [
+    {
+     "src": "中文维基百科《拉丁语》",
+     "text": "拉丁语（lingua latīna，國際音標：[ˈlɪŋɡʷa laˈtiːna]）是印欧语系意大利语族的古典语言，是古羅馬的官方语言和通用语，當時的書面語古典拉丁語的使用至少可追溯至羅馬帝國的奥古斯都時期",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《拉丁语》",
+     "text": "拉丁語最初是台伯河下游拉丁姆（现今的拉齐奥）地区的方言，随着罗马共和国和之后罗马帝国的疆域扩张成为欧洲大部和环地中海地区的通用语",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "技术",
+   "defs": [
+    {
+     "src": "中文维基百科《技术》",
+     "text": "技术（英語：technology，词源为古希臘語：τέχνη + -λογία，意为“技巧学说”）可以指人類對機器、硬體或人造器皿的運用，但它也可以包含更廣的架構，如系統、組織方法學和技巧",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《技术》",
+     "text": "它是知識進化的主體，由社會形塑或形塑社會，如電腦等新技术的增生使人們相信技术是社會進化的決定性力量",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "心理",
+   "defs": [
+    {
+     "src": "中文维基百科《心理学》",
+     "text": "心理学是一门研究人类和动物的心理现象、意识和行为的科学",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《心理学》",
+     "text": "它既是一门理论学科，也是一门应用学科，包括理论心理学与应用心理学两大领域",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "问题",
+   "defs": [
+    {
+     "src": "中文维基百科《问题》",
+     "text": "问题（英語：problem，源自希腊语 πρόβλημα próblema，意为「障碍、难题」）是指在一个情境中，需要达成一个或多个目标，但无法立即确定应采取何种措施或动用何种资源来达成这些目标",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《问题》",
+     "text": "一般说来，问题包含以下三个基本成分：上下文（与问题相关的场景，一组已知的条件描述）、目标（关于构成问题结论的明确描述）、以及障碍（问题的正确解决方法不是显而易见的，必须通过一定的思维活动才能找到答案）",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "独立",
+   "defs": [
+    {
+     "src": "中文维基百科《独立》",
+     "text": "独立（英語：Independence）是指一个政府對其國家行使治理及自主權，對外擁有主權的狀況",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《独立》",
+     "text": "然而，一个“事实上”的独立国家，可能因为不同因素，在外交上不获得其他国家承认主权",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "文化",
+   "defs": [
+    {
+     "src": "中文维基百科《文化》",
+     "text": "文化（英語：culture，日語：文化／ぶんか，羅馬化：Bunka）是由古羅馬哲學家西塞羅首次使用拉丁文“cultura animi”定义，原意是“靈魂的培養”，由此衍生为生物在其发展过程中积累的与自身生活相关的知识或經驗，使其适应自然或周围的環境，是一群共同生活在相同自然環境及經濟生產方式的人所形成的一種約定俗成潛意識的外在表現",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《文化》",
+     "text": "对“文化”有各式各樣的定义，其中之一的意義是「相互通過學習人類思想與行為的精華來達到完美」",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "時間",
+   "defs": [
+    {
+     "src": "中文维基百科《时间》",
+     "text": "时间是事物存在的连续进程，从过去到现在并将一直延续到未来",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《时间》",
+     "text": "时间测量一直是科学家和技术专家关注的焦点",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "单位",
+   "defs": [
+    {
+     "src": "中文维基百科《单位》",
+     "text": "单位 (社会组织)，即工作單位，是計劃經濟時期乃至當代中華人民共和國的一個專有名詞，是對人所工作的組織機構的泛指統稱",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《单位》",
+     "text": "单位 (环论)，环的乘法可逆元（但不一定是上述「單位元」）",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "观察",
+   "defs": [
+    {
+     "src": "Wikidata Q193181 (en: observation)",
+     "text": "observation (观察): active acquisition of information from a primary source",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q1886657 (en: Veja)",
+     "text": "Veja (观察): Brazilian weekly magazine",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "普遍",
+   "defs": [
+    {
+     "src": "Wikidata Q3551307 (en: universal)",
+     "text": "universal (普遍): in metaphysics, a repeatable or recurrent quality that can be instantiated or exemplified by many particular things",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q319891 (en: universal suffrage)",
+     "text": "universal suffrage (普遍): political concept, the right to vote for all adult citizens",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "觀察",
+   "defs": [
+    {
+     "src": "中文维基百科《观察》",
+     "text": "观察或观测（英語：Observation）是从一次来源主动获取信息的活动",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《观察》",
+     "text": "在科学中，观察也可以是使用仪器来记录数据",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "经验",
+   "defs": [
+    {
+     "src": "中文维基百科《經驗》",
+     "text": "經驗（英語：Experience）一般是指有意識的事件，更具體地說是指知覺，或由這些有意識的過程產生的實踐知識和熟悉程度",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《經驗》",
+     "text": "在稍微不同的意義上，經驗不是指有意識的事件本身，而是指它們產生的實踐知識和熟悉程度",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "专业",
+   "defs": [
+    {
+     "src": "Wikidata Q28640 (zh描述)",
+     "text": "专业：需要特殊训练后才能从事的职业",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q28640 (en: profession)",
+     "text": "profession (专业): occupation requiring specialized training",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "化学",
+   "defs": [
+    {
+     "src": "中文维基百科《化學》",
+     "text": "化學是在原子、分子層次上研究物質的組成、結構、性質以及變化規律的科學",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《化學》",
+     "text": "化學研究的對象涉及物質之間的相互關係，或物質和能量之間的關聯",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "推理",
+   "defs": [
+    {
+     "src": "中文维基百科《逻辑推理》",
+     "text": "邏輯推理中有三種方式：演绎、归纳和溯因 給定前提、結論和規則，而前提導致結論，例如 前提：（可能因為／普遍次／某次）天下雨 规则：（可能因為）天下雨（普遍所以）地上濕 结论：（普遍所以／普遍次／某次）地上濕 演繹（Deductive reasoning）：用來決定結論 它使用規則和前提來推導出結論 數學家通常使用這種推理 舉例：\"（可能因為）天下雨（普遍所以）地上濕 （某次）天下雨，（普遍所以）地上濕 歸納（Inductive reasoning）：用來決定規則 它藉由大量的前提和結論所組成的例",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "互联",
+   "defs": [
+    {
+     "src": "中文维基百科《Peering》",
+     "text": "在计算机网络中，Peering（译为：对等互连、互联、对等操作、对等互联，等",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《Peering》",
+     "text": "后述使用“对等互连”作为代词）是独立管理的互联网网络自愿互联，用于为每个网络的“下游”用户之间交换流量",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "网络",
+   "defs": [
+    {
+     "src": "Wikidata Q1900326 (zh描述)",
+     "text": "网络：使用某種形式的談話或其他溝通方式將信息或數據傳輸到一起的一組事物",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q1900326 (en: network)",
+     "text": "network (网络): system of objects that are connected together to exchange something (e.g. objects, materials or information)",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "自己",
+   "defs": [
+    {
+     "src": "中文维基百科《自我》",
+     "text": "自我（英語：self），或自己、自身，指的是自己所能操縱的一具肉體，或者對其存在、人格、特色所產生的一種有意識的認知，與“他者”有著明顯的區分",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《自我》",
+     "text": "通常人類個體會認為他們自身是一個連續性、整合、不可分、而且具備獨特的自我，對自己的意象、人格特質會持有的整體知覺與態度",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "条件",
+   "defs": [
+    {
+     "src": "中文维基百科《条件》",
+     "text": "条件是指制约事物发生、存在或发展的因素",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "理论",
+   "defs": [
+    {
+     "src": "中文维基百科《理論》",
+     "text": "理论（英語：theory），又称学说或学说理论，指对自然或社会现象合乎逻辑的推论性总结，建立在已有的实证知识、经验、事实、法则、认知及经过验证的假说之上，通过一般化与演绎推理等方法形成",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《理論》",
+     "text": "在日常用语中，“理论”常被用来指称未经证实或纯属推测的想法，而这种用法在科学语境中更准确地称为假说",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "提供",
+   "defs": [
+    {
+     "src": "Wikidata Q2539564 (en: Offer Nissim)",
+     "text": "Offer Nissim (提供): Israeli DJ and producer",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q2086415 (en: Angel, season 3)",
+     "text": "Angel, season 3 (提供): season of television series",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "科學",
+   "defs": [
+    {
+     "src": "中文维基百科《科学》",
+     "text": "科学不在於寻求绝对无误的真理，而是在现有基础上，以科學方法不斷嘗試揭露和確認客觀世界的運作法則和原理等",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《科学》",
+     "text": "在西羅馬帝國衰亡後，有關地區的科學研究活動大幅衰退",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "關係",
+   "defs": [
+    {
+     "src": "Wikidata Q130901 (zh描述)",
+     "text": "關係：任何一組有序對; （在甲組上）甲的有序元素對的集合，即甲×甲的子集; （在兩組甲和乙之間）有序對的集合，其中甲中的第一個元素和乙中的第二個元素",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q130901 (en: binary relation)",
+     "text": "binary relation (關係): set of ordered pairs with first element in A and second element in B",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "图像",
+   "defs": [
+    {
+     "src": "中文维基百科《图像》",
+     "text": "图像（image）依语境又称像、影像、物像，是人对“视觉”感知的物质再现，也是物体反射或辐射电磁波能量强度的连续多维空间信息、显示、记录",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《图像》",
+     "text": "广义上，图像尚包括“非视觉”图像和“非视域”图像",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "引擎",
+   "defs": [
+    {
+     "src": "中文维基百科《发动机》",
+     "text": "发动机（motor）又称引擎（engine），音译马达，泛指任何将储蓄的势能（燃料中的化學能、电网和电池中的电能、流体的机械能等等）转化为动能做功的机器",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《发动机》",
+     "text": "引擎可以用来直接驱动交通工具前进，或是作为其他装置如发电机的动力来源",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "最终",
+   "defs": [
+    {
+     "src": "Wikidata Q30013662 (zh描述)",
+     "text": "最终：同類型事物中最晚出現者",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q30013662 (en: last)",
+     "text": "last (最终): final, ultimate, coming after all others of its kind",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "设计",
+   "defs": [
+    {
+     "src": "中文维基百科《設計》",
+     "text": "所謂設計，即「设想和计划，设想是目的，计划是过程安排」，通常是指有目標和計劃的創作行為及活动",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "组织",
+   "defs": [
+    {
+     "src": "中文维基百科《組織》",
+     "text": "组织 (社会科学)，社会学概念的組織 组织 (生物学)，生物学概念的组织，又稱為生物組織，或身體組織 XIII機關（Organization XIII），王國之心系列中的一個虛構組織",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "關於",
+   "defs": [
+    {
+     "src": "Wikidata Q22100530 (zh描述)",
+     "text": "關於：日本輕小說系列",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q22100530 (en: That Time I Got Reincarnated as a Slime)",
+     "text": "That Time I Got Reincarnated as a Slime (關於): Japanese light novel series",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "核心",
+   "defs": [
+    {
+     "src": "中文维基百科《核心》",
+     "text": "内核，電腦的作業系統 核心家庭，也称为核式家庭 领导核心，对部分中华人民共和国最高领导人、中共中央总书记的称呼 核心价值观，中国政治术语 髓核，病毒的结构单位 天體的中心、中央，例如太陽核心",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "客體",
+   "defs": [
+    {
+     "src": "中文维基百科《客體》",
+     "text": "主體是觀察者，客體是被觀察的事物",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《客體》",
+     "text": "對於像笛卡爾這樣的現代哲學家來說，意識是一種認知狀態，它包括主體—它永遠不會被懷疑，因為只有它才能懷疑—以及一些可能被認為沒有真實或完全存在或不存在的客體",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "结果",
+   "defs": [
+    {
+     "src": "中文维基百科《因果关系》",
+     "text": "因果关系（英語：causality 或 causation），又称为因果性，简称因果，是一個事件（即“因”）和第二個事件（即“果”）之間的作用關係，其中後一事件被認為是前一事件的結果",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《因果关系》",
+     "text": "對某个结果產生影響的任何事件都是该结果的一个因素",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "数字",
+   "defs": [
+    {
+     "src": "中文维基百科《數字》",
+     "text": "數字（numerical digit，digit，numeral）或数符、数字符号、记数符号，是一種用來表示數（number）的書寫符號，数字的字是字符的意思",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《數字》",
+     "text": "数字因此也称数符（numeral，digit），即“数字符号本身”，此处的数字符号不是№或井字号的意思",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "模型",
+   "defs": [
+    {
+     "src": "中文维基百科《模型》",
+     "text": "模型是指用一個較為簡單的東西來代表另一個東西，具體來說可能是",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "电子",
+   "defs": [
+    {
+     "src": "中文维基百科《电子》",
+     "text": "电子（英語：Electron）是一种带有负电的次原子粒子，通常标记为 e−",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《电子》",
+     "text": "电子带有1/2自旋，是一种费米子，根據泡利不相容原理，任何兩個電子都不能處於同樣的量子態",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "赋予",
+   "defs": [
+    {
+     "src": "Wikidata Q119502897 (en: Examination and Relief of the Notarial Obligatory Right Which is Given Executive Effect)",
+     "text": "Examination and Relief of the Notarial Obligatory Right Which is Given Executive Effect (赋予): scholarly article in Jinan Journal (Philosophy & Social Science Edition), no. 4, 2020",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "活动",
+   "defs": [
+    {
+     "src": "Wikidata Q1914636 (en: activity)",
+     "text": "activity (活动): series of actions done by an agent which results in an external change of state",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q1656682 (zh描述)",
+     "text": "活动：节日或比赛等计划事件",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "发展",
+   "defs": [
+    {
+     "src": "Wikidata Q7562091 (en: development)",
+     "text": "development (发展): process of developing; growth, directed change",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q177323 (zh描述)",
+     "text": "发展：相對於其他國家而言生活水準較低的國家",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "原子",
+   "defs": [
+    {
+     "src": "中文维基百科《原子》",
+     "text": "原子（英語：atom）是构成化學元素的普通物质的最小单位",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《原子》",
+     "text": "原子也是化学变化中最小的粒子及元素化学性质的最小單位",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "粒子",
+   "defs": [
+    {
+     "src": "中文维基百科《粒子》",
+     "text": "在物質科學中，粒子（英語：particle，旧称 corpuscule）為占有微小局域的物体，其可以被赋予若干物理性质或化学性质，如体积、密度或质量 粒子在大小或数量上差别很大，从亚原子粒子（如：电子），到微观粒子（如：原子和分子），再到宏观粒子（如：粉末和其他颗粒材料） 对于亚原子粒子，在物理学中还须区分物质粒子（如电子，有静止质量）和媒介粒子（如光子，无静止质量） 粒子也可以用来创建更大物体的科学模型，这取决于它们聚集的程度，如在人群中移动的人类或运动的天体",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "位置",
+   "defs": [
+    {
+     "src": "中文维基百科《位置》",
+     "text": "位置（position）口语上一般指：所在或所占的地方，或所处的地位、职位",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《位置》",
+     "text": "几何位置，數學術語，即“位置向量”，三維空間相對於某參考點的質點位置",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "选择",
+   "defs": [
+    {
+     "src": "中文维基百科《選擇》",
+     "text": "選擇是判斷多個選項更值得選取的決定",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《選擇》",
+     "text": "如果是關於生物學的話會牽涉到性選擇、自然选择等",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "传达",
+   "defs": [
+    {
+     "src": "Wikidata Q5533726 (en: Gentleman Usher)",
+     "text": "Gentleman Usher (传达): courtier",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q6735830 (en: mailroom)",
+     "text": "mailroom (传达): place where mail of an organization or building is sorted",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "随机",
+   "defs": [
+    {
+     "src": "中文维基百科《随机性》",
+     "text": "随机性（英語：Randomness）这个词是用来表达目的、动机、规则或一些非科学用法的可预测性的缺失",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《随机性》",
+     "text": "一个随机的过程是一个不定因子不断产生的重复过程，但它可能遵循某个概率分布",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "計算",
+   "defs": [
+    {
+     "src": "中文维基百科《计算》",
+     "text": "計算（英語：Calculation）是一種將「單一或多個的輸入值」轉換為「單一或多個的結果」的一種思考過程",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《计算》",
+     "text": "計算的定義有許多種使用方式，有相當精確的定義，例如使用各種算法進行的「算术」，也有較為抽象的定義，例如在一場競爭中「策略的計算」或是「計算」兩人之間關係的成功機率",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "建立",
+   "defs": [
+    {
+     "src": "Wikidata Q3075355 (en: founding)",
+     "text": "founding (建立): action of creating an organization or other entity intended to endure",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q13766920 (zh描述)",
+     "text": "建立：中国辽宁省营口市大石桥市下辖镇",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "大小",
+   "defs": [
+    {
+     "src": "中文维基百科《大小》",
+     "text": "大小（size）一般是指事物的量度（magnitude）或維度（dimensions），是透過比較更大和更小之物件的測量過程從而抽像出來的概念",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《大小》",
+     "text": "大小有時會稱為尺寸（不完全與大小一詞等價，參見§尺寸一節）、尺碼（多用於指衣物的大小）等",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "活動",
+   "defs": [
+    {
+     "src": "Wikidata Q1914636 (en: activity)",
+     "text": "activity (活動): series of actions done by an agent which results in an external change of state",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q14949718 (en: Cold Blooded)",
+     "text": "Cold Blooded (活動): 2012 Canadian film by Jason Lapeyre",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "游戏",
+   "defs": [
+    {
+     "src": "中文维基百科《游戏》",
+     "text": "游戏，既可以指人的一种娱乐活动，也可以指這種活動過程",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《游戏》",
+     "text": "游戏是一種有組織的玩耍，一般是以娛樂為目的，有時也有教育目的",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "思维",
+   "defs": [
+    {
+     "src": "中文维基百科《思想》",
+     "text": "最通俗的定義中，思想是獨立於感官刺激而發生的認知過程，最典型的形式是判斷、推理、概念形成、問題解決和審議（deliberation）",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《思想》",
+     "text": "在稍微不同的意義上，“思想”一詞不是指心智過程本身，而是指由這些過程帶來的心智狀態或觀念系統",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "目前",
+   "defs": [
+    {
+     "src": "中文维基百科《今天》",
+     "text": "今日（英語：Today），又称今天，現在時態，是正在经历的这一地球日",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "数学",
+   "defs": [
+    {
+     "src": "中文维基百科《数学》",
+     "text": "数学是研究數量、结构以及空间等概念及其变化的一門学科，屬於形式科學的一種",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《数学》",
+     "text": "数学并成为許多國家及地區的教育中的一部分",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "已经",
+   "defs": [
+    {
+     "src": "Wikidata Q20044893 (zh描述)",
+     "text": "已经：日本輕小說系列",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q20044893 (en: WorldEnd)",
+     "text": "WorldEnd (已经): Japanese light novel series",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "語言",
+   "defs": [
+    {
+     "src": "中文维基百科《語言》",
+     "text": "人類的語言具有豐富的多樣性，因此語言也是建構文化以及一個人的身分認同的主要成分之一",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《語言》",
+     "text": "自然语言常以口述或手語方式表達，但任何語言都可以用聲音（如口哨語言）、視覺（如手語）或是觸覺剌激（如盲文）来表现",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "学家",
+   "defs": []
+  },
+  {
+   "term": "互联网",
+   "defs": [
+    {
+     "src": "中文维基百科《互联网》",
+     "text": "互联网（英語：Internet，台湾称网际网路，中国大陆、新马泰又称因特网）是20世紀末期興起電腦網路與電腦網路之間所串連成的龐大網路系統",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "服务",
+   "defs": [
+    {
+     "src": "中文维基百科《服务》",
+     "text": "中文裡自古服务這句話就是为其他人提供的劳动，例如《論語》為政篇中「有事，弟子服其勞，有酒食，先生饌",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《服务》",
+     "text": "马克思在资本论里面认为：服务是使財貨的使用价值得到发挥",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "搜索引擎",
+   "defs": [
+    {
+     "src": "中文维基百科《搜索引擎》",
+     "text": "搜索引擎（英語：search engine）是一种信息检索系统，旨在协助搜索存储在计算机系统中的信息",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "中文维基百科《搜索引擎》",
+     "text": "网络搜索引擎是最常见、公开的一种搜索引擎，其功能为搜索万维网上储存的信息",
+     "from": "cloud/v7"
+    }
+   ]
+  },
+  {
+   "term": "斷點",
+   "defs": [
+    {
+     "src": "Wikidata Q634179 (zh描述)",
+     "text": "斷點：由于调试而故意在程序中停止或暂停的地方",
+     "from": "cloud/v7"
+    },
+    {
+     "src": "Wikidata Q634179 (en: breakpoint)",
+     "text": "breakpoint (斷點): intentional stopping or pausing place in a program, used for debugging",
+     "from": "cloud/v7"
+    }
+   ]
+  }
+ ]
+}
