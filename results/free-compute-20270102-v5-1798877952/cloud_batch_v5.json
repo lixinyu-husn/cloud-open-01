@@ -1,0 +1,294 @@
+{
+  "utc": "2027-01-02T08:19:52Z",
+  "probe_total": 10,
+  "triple_pass": 4,
+  "dual_pass": 4,
+  "triple_names": [
+    "freeai/deepseek-r1",
+    "kilo/kilo-auto",
+    "kilo/nemotron35",
+    "blockrun/minimax-m31"
+  ],
+  "dual_names": [
+    "freeai/deepseek-r1",
+    "kilo/kilo-auto",
+    "kilo/nemotron35",
+    "blockrun/minimax-m31"
+  ],
+  "probe_sec": 25.234,
+  "checks": [
+    {
+      "name": "freeai/qwen-coder",
+      "base": "https://api.free.ai/v1",
+      "model": "qwen-coder",
+      "q1": {
+        "status": 200,
+        "ms": 587,
+        "judge": false,
+        "reply": "4/7"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 316,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 312,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "freeai/deepseek-r1",
+      "base": "https://api.free.ai/v1",
+      "model": "deepseek-r1",
+      "q1": {
+        "status": 200,
+        "ms": 1223,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 759,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 742,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": true,
+      "dual_pass": true
+    },
+    {
+      "name": "kilo/particle-1",
+      "base": "https://ai-gateway.kilo.ai/api/v1",
+      "model": "particle-ai/particle-1:free",
+      "q1": {
+        "status": 200,
+        "ms": 2259,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 429,
+        "judge": false,
+        "err": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:f"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "kilo/lfm-3-1.7b",
+      "base": "https://ai-gateway.kilo.ai/api/v1",
+      "model": "liquid/lfm-3-1.7b:free",
+      "q1": {
+        "status": 200,
+        "ms": 4433,
+        "judge": false,
+        "reply": ""
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "kilo/kilo-auto",
+      "base": "https://ai-gateway.kilo.ai/api/v1",
+      "model": "kilo-auto/free",
+      "q1": {
+        "status": 200,
+        "ms": 2131,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 1344,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 1309,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": true,
+      "dual_pass": true
+    },
+    {
+      "name": "kilo/nemotron35",
+      "base": "https://ai-gateway.kilo.ai/api/v1",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "q1": {
+        "status": 200,
+        "ms": 6426,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 4943,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 5079,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": true,
+      "dual_pass": true
+    },
+    {
+      "name": "apisfreellm/free-ai",
+      "base": "https://api.apisfreellm.com/v1",
+      "model": "free-ai",
+      "q1": {
+        "status": 200,
+        "ms": 815,
+        "judge": false,
+        "reply": "7/10"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 505,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 363,
+        "judge": false,
+        "reply": "12"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "apillmfree/free-ai",
+      "base": "https://api.apillmfree.com/v1",
+      "model": "free-ai",
+      "q1": {
+        "status": 200,
+        "ms": 815,
+        "judge": false,
+        "reply": "7/10"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 400,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 429,
+        "judge": false,
+        "err": "{\"error\":{\"message\":\"Rate limit: 1 request per second and 2 parallel requests per IP address. Retry "
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "blockrun/nemotron-ultra",
+      "base": "https://blockrun.ai/api/v1",
+      "model": "nvidia/nemotron-3-ultra-550b",
+      "q1": {
+        "status": 200,
+        "ms": 1144,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 429,
+        "judge": false,
+        "err": "{\"error\":{\"message\":\"Free model capacity exhausted — retry shortly, or use a paid model (from $0.002"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "blockrun/minimax-m31",
+      "base": "https://blockrun.ai/api/v1",
+      "model": "nvidia/minimax-m3.1-flash",
+      "q1": {
+        "status": 200,
+        "ms": 1136,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 2149,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 1532,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": true,
+      "dual_pass": true
+    }
+  ],
+  "batch_total": 5,
+  "batch_ok": 5,
+  "batch_sec": 7.449,
+  "answers": [
+    {
+      "idx": 0,
+      "prompt": "把这句话压缩成不超过12个字的要点：全知信息池通过低优先级守护和热快照把记忆注入开销压到0.2毫秒以内。",
+      "ok": true,
+      "channel": "freeai/deepseek-r1",
+      "ms": 5530,
+      "reply": "**要点：记忆注入开销≤0.2毫秒**（11字）\n\n备选：\n- 注入开销压至0.2毫秒内\n- 守护+热快照：注入开销0.2ms内\n- 记忆注入开销低于0.2毫秒"
+    },
+    {
+      "idx": 1,
+      "prompt": "把下面文本分类为「算力/减负/账号/其他」之一，只输出类别：GitHub Actions公开仓库标准runner提供免费无限分钟。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 3151,
+      "reply": "算力"
+    },
+    {
+      "idx": 2,
+      "prompt": "把「批量采集与统计报表适合迁移到云端执行」翻译成英文，只给译文。",
+      "ok": true,
+      "channel": "freeai/qwen-coder",
+      "ms": 393,
+      "reply": "Batch collection and statistical reports are suitable for migration to the cloud."
+    },
+    {
+      "idx": 3,
+      "prompt": "用一句不超过30字的话解释什么是单实例OS级字节锁。",
+      "ok": true,
+      "channel": "freeai/qwen-coder",
+      "ms": 1477,
+      "reply": "单实例操作系统级字节锁是一种由操作系统内核在全局范围内统一管理、以字节为粒度对文件进行加锁的机制，确保同一时刻整个系统内对同一文件同一字节区间的访问互斥。\n\n**核心要点：**\n\n1. **\"单实例\"**：锁的管理和记录在整个操作系统中只有一份，所有进程共享同一套锁状态。\n2. **\"OS级\"**：由操作系统内核直接维护，而非某个应用程序自行实现。\n3. **\"字节锁\"**：锁定粒度精确到文件的某个字节（或字节区间），而非整个文件。\n4. **跨进程可见**：任何进程对某字节加锁后，其他进程（无论属于哪个用户）都能看到该锁状态。\n\n典型代表如传统 Unix 的 `flock()` 机制。"
+    },
+    {
+      "idx": 4,
+      "prompt": "从这段中只提取数字：本机内存28GB，修复前可用1.03GB，修复后可用17.6GB，ffmpeg从507降到0。",
+      "ok": true,
+      "channel": "freeai/qwen-coder",
+      "ms": 413,
+      "reply": "28 1.03 17.6 507 0"
+    }
+  ],
+  "cpu_task": "sieve_eratosthenes_12M",
+  "prime_count": 788060,
+  "prime_sieve_sha16": "eee2c9617e59bc8e",
+  "compute_sec": 0.087,
+  "note": "v5 cloud proxy: cloud runner executes real user batch inference + CPU sieve with separate egress IP"
+}

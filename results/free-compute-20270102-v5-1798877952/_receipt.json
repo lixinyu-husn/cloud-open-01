@@ -1,0 +1,32 @@
+{
+  "id": "free-compute-20270102-v5-1798877952",
+  "status": "ok",
+  "started_at": "2027-01-02T08:19:27+00:00",
+  "finished_at": "2027-01-02T08:19:52+00:00",
+  "duration_sec": 25.45,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "cloud_batch_v5.json",
+      "bytes": 8039
+    },
+    {
+      "path": "job.py",
+      "bytes": 6414
+    },
+    {
+      "path": "prompts.txt",
+      "bytes": 585
+    }
+  ],
+  "stdout_tail": "CLOUD_TRIPLE ['freeai/deepseek-r1', 'kilo/kilo-auto', 'kilo/nemotron35', 'blockrun/minimax-m31'] DUAL ['freeai/deepseek-r1', 'kilo/kilo-auto', 'kilo/nemotron35', 'blockrun/minimax-m31']\nFREE_COMPUTE_V5_CLOUD_OK 4 10 5 5 788060 eee2c9617e59bc8e\n",
+  "exit_code": 0
+}
