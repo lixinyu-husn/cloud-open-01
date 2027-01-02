@@ -1,0 +1,64 @@
+[
+  {
+    "name": "zh_wiki_rest",
+    "status": 200,
+    "ms": 145,
+    "bytes": 2044,
+    "sample": "{\"type\":\"standard\",\"title\":\"信息\",\"displaytitle\":\"<span lang=\\\"zh\\\" dir=\\\"ltr\\\"><span class=\\\"mw-page-title-main\\\">信息</span></span>\",\"namespace\":{\"id\":0,\"text\":\"\"},\"wikibase_item\":\"Q"
+  },
+  {
+    "name": "zh_wiki_api",
+    "status": 200,
+    "ms": 132,
+    "bytes": 1932,
+    "sample": "{\"batchcomplete\":\"\",\"query\":{\"pages\":{\"22128\":{\"pageid\":22128,\"ns\":0,\"title\":\"\\u4fe1\\u606f\",\"extract\":\"\\u4fe1\\u606f\\uff08\\u82f1\\u8a9e\\uff1ainformation\\uff09\\u662f\\u4e00\\u9879\\u62bd"
+  },
+  {
+    "name": "en_wiki_rest",
+    "status": 200,
+    "ms": 159,
+    "bytes": 3067,
+    "sample": "{\"type\":\"standard\",\"title\":\"Information\",\"displaytitle\":\"<span lang=\\\"en\\\" dir=\\\"ltr\\\"><span class=\\\"mw-page-title-main\\\">Information</span></span>\",\"namespace\":{\"id\":0,\"text\":\"\"},"
+  },
+  {
+    "name": "en_wiki_api",
+    "status": 200,
+    "ms": 139,
+    "bytes": 3913,
+    "sample": "{\"batchcomplete\":\"\",\"query\":{\"pages\":{\"18985062\":{\"pageid\":18985062,\"ns\":0,\"title\":\"Information\",\"extract\":\"Information is an abstract concept that refers to something which has th"
+  },
+  {
+    "name": "wikidata",
+    "status": 200,
+    "ms": 227,
+    "bytes": 440,
+    "sample": "{\"entities\":{\"Q420\":{\"type\":\"item\",\"id\":\"Q420\",\"descriptions\":{\"en\":{\"language\":\"en\",\"value\":\"scientific study of living things, especially their structure, function, growth, evolu"
+  },
+  {
+    "name": "wiktionary",
+    "status": 200,
+    "ms": 3409,
+    "bytes": 340,
+    "sample": "{\"batchcomplete\":\"\",\"warnings\":{\"extracts\":{\"*\":\"HTML may be malformed and/or unbalanced and may omit inline images. Use at your own risk. Known problems are listed at https://www."
+  },
+  {
+    "name": "sep",
+    "status": 200,
+    "ms": 182,
+    "bytes": 12000,
+    "sample": "<!DOCTYPE html>\n<!--[if lt IE 7]> <html class=\"ie6 ie\"> <![endif]-->\n<!--[if IE 7]>    <html class=\"ie7 ie\"> <![endif]-->\n<!--[if IE 8]>    <html class=\"ie8 ie\"> <![endif]-->\n<!--["
+  },
+  {
+    "name": "baidu_baike",
+    "status": 0,
+    "ms": 2331,
+    "err": "HTTP Error 403: Forbidden"
+  },
+  {
+    "name": "zh_m_wiki",
+    "status": 200,
+    "ms": 279,
+    "bytes": 2044,
+    "sample": "{\"type\":\"standard\",\"title\":\"信息\",\"displaytitle\":\"<span lang=\\\"zh\\\" dir=\\\"ltr\\\"><span class=\\\"mw-page-title-main\\\">信息</span></span>\",\"namespace\":{\"id\":0,\"text\":\"\"},\"wikibase_item\":\"Q"
+  }
+]

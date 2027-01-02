@@ -1,0 +1,28 @@
+{
+  "id": "omni-source-probe-20270102",
+  "status": "ok",
+  "started_at": "2027-01-02T08:30:23+00:00",
+  "finished_at": "2027-01-02T08:30:30+00:00",
+  "duration_sec": 7.06,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 1869
+    },
+    {
+      "path": "source_probe.json",
+      "bytes": 2603
+    }
+  ],
+  "stdout_tail": "SOURCE_PROBE [('zh_wiki_rest', 200, 145), ('zh_wiki_api', 200, 132), ('en_wiki_rest', 200, 159), ('en_wiki_api', 200, 139), ('wikidata', 200, 227), ('wiktionary', 200, 3409), ('sep', 200, 182), ('baidu_baike', 0, 2331), ('zh_m_wiki', 200, 279)]\n",
+  "exit_code": 0
+}
