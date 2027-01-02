@@ -1,0 +1,1992 @@
+{
+ "utc": "2027-01-02T08:32:42Z",
+ "total": 175,
+ "closed": 7,
+ "open": [
+  "含义",
+  "熵",
+  "数据",
+  "信号",
+  "载体",
+  "客观世界",
+  "状态",
+  "运动",
+  "决策",
+  "能力",
+  "存在",
+  "视角",
+  "知道",
+  "内容",
+  "消息",
+  "意义",
+  "语义",
+  "本体论",
+  "认识论",
+  "物质",
+  "意识",
+  "宇宙",
+  "一切",
+  "形式",
+  "物理",
+  "系统",
+  "世界",
+  "能量",
+  "对象",
+  "过程",
+  "个人",
+  "哲学",
+  "现实",
+  "了解",
+  "事件",
+  "概念",
+  "变化",
+  "客观事物",
+  "认知",
+  "认识",
+  "测量",
+  "运载",
+  "语言",
+  "符号",
+  "逻辑",
+  "真理",
+  "价值",
+  "时间",
+  "空间",
+  "因果",
+  "规律",
+  "结构",
+  "功能",
+  "主体",
+  "客体",
+  "实践",
+  "种子",
+  "规则",
+  "真全知闭包",
+  "真全知闭",
+  "全知闭包",
+  "真全知",
+  "全知闭",
+  "知闭包",
+  "真全",
+  "知闭",
+  "闭包",
+  "事物",
+  "百科",
+  "项目",
+  "客观",
+  "真全知闭包种",
+  "全知闭包种子",
+  "知闭包种子定",
+  "全知闭包种",
+  "知闭包种子",
+  "闭包种子定",
+  "知闭包种",
+  "闭包种子",
+  "包种子定",
+  "闭包种",
+  "包种子",
+  "种子定",
+  "包种",
+  "子定",
+  "百度百科",
+  "百度百",
+  "度百科",
+  "百度",
+  "度百",
+  "真全知闭包定",
+  "全知闭包定义",
+  "全知闭包定",
+  "知闭包定义",
+  "知闭包定",
+  "闭包定义",
+  "闭包定",
+  "包定义",
+  "包定",
+  "一个",
+  "文维基百科",
+  "文维基百",
+  "维基百科",
+  "文维基",
+  "维基百",
+  "基百科",
+  "文维",
+  "维基",
+  "基百",
+  "质押",
+  "代币",
+  "基本",
+  "确定",
+  "定性",
+  "包括",
+  "识论",
+  "本项目",
+  "本项",
+  "领域",
+  "确定性",
+  "本体",
+  "研究",
+  "管理",
+  "特定",
+  "能够",
+  "体论",
+  "作用",
+  "各种",
+  "客观世",
+  "观世界",
+  "观世",
+  "用户",
+  "平台",
+  "代币质押",
+  "代币质",
+  "币质押",
+  "币质",
+  "摘要",
+  "一种",
+  "方面",
+  "主要",
+  "透过",
+  "获得",
+  "持续",
+  "决定",
+  "用来",
+  "内容指",
+  "指事物",
+  "容指",
+  "指事",
+  "各种事",
+  "种事",
+  "项目是一",
+  "目是一",
+  "背景",
+  "待办",
+  "断点",
+  "支持",
+  "用户通过质押",
+  "户通过质押平",
+  "通过质押平台",
+  "用户通过质",
+  "户通过质押",
+  "通过质押平",
+  "过质押平台",
+  "用户通过",
+  "户通过质",
+  "通过质押"
+ ],
+ "defs": 10,
+ "sec": 1.8,
+ "rows": [
+  {
+   "term": "全知",
+   "defs": [
+    {
+     "src": "中文维基百科《全知》",
+     "text": "全知（英語：omniscience，/ɒmˈnɪʃəns/）",
+     "from": "cloud/zh_wiki_api"
+    }
+   ],
+   "sources_ok": [
+    "zh_wiki"
+   ],
+   "errors": {
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "信息",
+   "defs": [
+    {
+     "src": "中文维基百科《信息》",
+     "text": "信息（英語：information）是一项抽象的概念，指可被传达之事物",
+     "from": "cloud/zh_wiki_api"
+    },
+    {
+     "src": "中文维基百科《信息》",
+     "text": "任何不完全是随机的自然过程以及任何媒介中可观察的模式都可以说传达了某种数量的信息",
+     "from": "cloud/zh_wiki_api"
+    }
+   ],
+   "sources_ok": [
+    "zh_wiki"
+   ],
+   "errors": {
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "全部",
+   "defs": [
+    {
+     "src": "中文维基百科《全部 (Beyond精選專輯)》",
+     "text": "《全部》是滾石替beyond發行的精選集",
+     "from": "cloud/zh_wiki_api"
+    }
+   ],
+   "sources_ok": [
+    "zh_wiki"
+   ],
+   "errors": {
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "定义",
+   "defs": [
+    {
+     "src": "中文维基百科《定义》",
+     "text": "定义是人为订定的，是用以规范词语或概念的陈述，属于一种规定，并非推理的结论",
+     "from": "cloud/zh_wiki_api"
+    }
+   ],
+   "sources_ok": [
+    "zh_wiki"
+   ],
+   "errors": {
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "解释",
+   "defs": [
+    {
+     "src": "中文维基百科《解釋》",
+     "text": "解釋是一組陳述，通常用來描述一組事實，闡明這些事實的原因、背景和後果。這種描述可以建立推理規則或公理，並可以闡明與任何對象或被檢查的現象有關的現有推理規則或公理。\n在哲學中，解釋是一組陳述，它使對象、事件或事態的存在或發生變得可理解。最常見的解釋形式是因果解釋。如演繹法的解釋，包括將被解釋物歸入一個概括中，從中可以得出演繹論證（例如，“所有氣體在加熱時都會膨脹；這種氣體被加熱；因此，這種氣體會膨脹”）。還有統計解釋（英語：statistical explanation），包括將解釋性歸入一個概括性的歸納支持下（例如",
+     "from": "cloud/zh_wiki_api"
+    }
+   ],
+   "sources_ok": [
+    "zh_wiki"
+   ],
+   "errors": {
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "含义",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "知识",
+   "defs": [
+    {
+     "src": "中文维基百科《知识》",
+     "text": "知识是对某个主题「認知」與「識別」的行為藉以确信的认识，并且这些认识拥有潜在的能力为特定目的而使用",
+     "from": "cloud/zh_wiki_api"
+    },
+    {
+     "src": "中文维基百科《知识》",
+     "text": "认知事物的能力是哲学中充满争议的中心议题之一，并且拥有它自己的分支—知识论",
+     "from": "cloud/zh_wiki_api"
+    }
+   ],
+   "sources_ok": [
+    "zh_wiki"
+   ],
+   "errors": {
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "不确定性",
+   "defs": [
+    {
+     "src": "中文维基百科《不确定性》",
+     "text": "不确定性（英語：uncertainty，incertitude）或不确定度，是指涉及不完美或未知信息的情境",
+     "from": "cloud/zh_wiki_api"
+    },
+    {
+     "src": "中文维基百科《不确定性》",
+     "text": "在计量学中，不确定性是表征测量结果分散性的参数，也是描述未定误差特征的量值，一般用可能发生的概率或区间表示",
+     "from": "cloud/zh_wiki_api"
+    }
+   ],
+   "sources_ok": [
+    "zh_wiki"
+   ],
+   "errors": {
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "熵",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "数据",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "信号",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "载体",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "客观世界",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "状态",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "运动",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "决策",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "能力",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "存在",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "视角",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "知道",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "内容",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "消息",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "意义",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "语义",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "本体论",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "认识论",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "物质",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "意识",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "宇宙",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "一切",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "形式",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "物理",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too Many Requests"
+   }
+  },
+  {
+   "term": "系统",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "世界",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "能量",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too Many Requests",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "对象",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "过程",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "个人",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "哲学",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "现实",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "了解",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "事件",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "概念",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "变化",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "客观事物",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "认知",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "认识",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "测量",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "运载",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "语言",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "符号",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "逻辑",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "真理",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "价值",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "时间",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "空间",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "因果",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "规律",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "结构",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "功能",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "主体",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "客体",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "实践",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "种子",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "规则",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "真全知闭包",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "真全知闭",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "全知闭包",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "真全知",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "全知闭",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "知闭包",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "真全",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "知闭",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "闭包",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "事物",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "百科",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "项目",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "客观",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "真全知闭包种",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "全知闭包种子",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "知闭包种子定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "全知闭包种",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "知闭包种子",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "闭包种子定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "知闭包种",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "闭包种子",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "包种子定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "闭包种",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "包种子",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "种子定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "包种",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "子定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "百度百科",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "百度百",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "度百科",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "百度",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "度百",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "真全知闭包定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "全知闭包定义",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "全知闭包定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "知闭包定义",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "知闭包定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "闭包定义",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "闭包定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "包定义",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "包定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "一个",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "文维基百科",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "文维基百",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "维基百科",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "文维基",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "维基百",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "基百科",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "文维",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "维基",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "基百",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "质押",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "代币",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "基本",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "确定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "定性",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "包括",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "识论",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "本项目",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "本项",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "领域",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "确定性",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "本体",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "研究",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "管理",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "特定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "能够",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "体论",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "作用",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "各种",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "客观世",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "观世界",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "观世",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "用户",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "平台",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "代币质押",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "代币质",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "币质押",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "币质",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "摘要",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "一种",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "方面",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "主要",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "透过",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "获得",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "持续",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too Many Requests",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "决定",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "用来",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "内容指",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "指事物",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "容指",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "指事",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "各种事",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "种事",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "项目是一",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "目是一",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "背景",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "待办",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "断点",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "支持",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "用户通过质押",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "户通过质押平",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "通过质押平台",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "用户通过质",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "户通过质押",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "通过质押平",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "过质押平台",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "用户通过",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "户通过质",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  },
+  {
+   "term": "通过质押",
+   "defs": [],
+   "sources_ok": [],
+   "errors": {
+    "zh_wiki": "HTTP Error 429: Too many requests (f061ab2)",
+    "wikidata": "HTTP Error 429: Too many requests (f061ab2)",
+    "wiktionary": "HTTP Error 429: Too many requests (f061ab2)"
+   }
+  }
+ ]
+}

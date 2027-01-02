@@ -1,0 +1,32 @@
+{
+  "id": "omni-trueall-v6",
+  "status": "ok",
+  "started_at": "2027-01-02T08:32:40+00:00",
+  "finished_at": "2027-01-02T08:32:42+00:00",
+  "duration_sec": 1.92,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "candidates.json",
+      "bytes": 2125
+    },
+    {
+      "path": "defs_v6.json",
+      "bytes": 52534
+    },
+    {
+      "path": "job.py",
+      "bytes": 4662
+    }
+  ],
+  "stdout_tail": "OMNI_V6_CLOUD_OK 7 / 175 defs 10 sec 1.8\n",
+  "exit_code": 0
+}
