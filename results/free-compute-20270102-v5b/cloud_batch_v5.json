@@ -1,0 +1,365 @@
+{
+  "utc": "2027-01-02T08:16:20Z",
+  "probe_total": 10,
+  "triple_pass": 3,
+  "dual_pass": 3,
+  "triple_names": [
+    "kilo/lfm-3-1.7b",
+    "kilo/kilo-auto",
+    "kilo/nemotron35"
+  ],
+  "dual_names": [
+    "kilo/lfm-3-1.7b",
+    "kilo/kilo-auto",
+    "kilo/nemotron35"
+  ],
+  "probe_sec": 94.326,
+  "checks": [
+    {
+      "name": "freeai/qwen-coder",
+      "base": "https://api.free.ai/v1",
+      "model": "qwen-coder",
+      "q1": {
+        "status": 503,
+        "judge": false,
+        "err": "{\"error\":\"Chat models are restarting. Please resend in a few seconds.\",\"error_id\":\"d196d006\"}"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "freeai/deepseek-r1",
+      "base": "https://api.free.ai/v1",
+      "model": "deepseek-r1",
+      "q1": {
+        "status": 503,
+        "judge": false,
+        "err": "{\"error\":\"Chat models are restarting. Please resend in a few seconds.\",\"error_id\":\"a641fe7c\"}"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "kilo/particle-1",
+      "base": "https://ai-gateway.kilo.ai/api/v1",
+      "model": "particle-ai/particle-1:free",
+      "q1": {
+        "status": 429,
+        "judge": false,
+        "err": "{\"error\":{\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"particle-ai/particle-1:f"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "kilo/lfm-3-1.7b",
+      "base": "https://ai-gateway.kilo.ai/api/v1",
+      "model": "liquid/lfm-3-1.7b:free",
+      "q1": {
+        "status": 200,
+        "ms": 1898,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 1548,
+        "judge": true,
+        "reply": "\\boxed{\\frac{1}{6}}"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 987,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": true,
+      "dual_pass": true
+    },
+    {
+      "name": "kilo/kilo-auto",
+      "base": "https://ai-gateway.kilo.ai/api/v1",
+      "model": "kilo-auto/free",
+      "q1": {
+        "status": 200,
+        "ms": 4209,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 1268,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 1597,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": true,
+      "dual_pass": true
+    },
+    {
+      "name": "kilo/nemotron35",
+      "base": "https://ai-gateway.kilo.ai/api/v1",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "q1": {
+        "status": 200,
+        "ms": 4086,
+        "judge": true,
+        "reply": "2/5"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 3310,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 3621,
+        "judge": true,
+        "reply": "8"
+      },
+      "triple_pass": true,
+      "dual_pass": true
+    },
+    {
+      "name": "apisfreellm/free-ai",
+      "base": "https://api.apisfreellm.com/v1",
+      "model": "free-ai",
+      "q1": {
+        "status": 200,
+        "ms": 725,
+        "judge": false,
+        "reply": "7/10"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 632,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 200,
+        "ms": 723,
+        "judge": false,
+        "reply": "12"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "apillmfree/free-ai",
+      "base": "https://api.apillmfree.com/v1",
+      "model": "free-ai",
+      "q1": {
+        "status": 200,
+        "ms": 697,
+        "judge": false,
+        "reply": "7/10"
+      },
+      "q2": {
+        "status": 200,
+        "ms": 465,
+        "judge": true,
+        "reply": "1/6"
+      },
+      "q3": {
+        "status": 429,
+        "judge": false,
+        "err": "{\"error\":{\"message\":\"Rate limit: 1 request per second and 2 parallel requests per IP address. Retry "
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "blockrun/nemotron-ultra",
+      "base": "https://blockrun.ai/api/v1",
+      "model": "nvidia/nemotron-3-ultra-550b",
+      "q1": {
+        "status": 429,
+        "judge": false,
+        "err": "{\"error\":{\"message\":\"Free model capacity exhausted — retry shortly, or use a paid model (from $0.002"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    },
+    {
+      "name": "blockrun/minimax-m31",
+      "base": "https://blockrun.ai/api/v1",
+      "model": "nvidia/minimax-m3.1-flash",
+      "q1": {
+        "status": 429,
+        "judge": false,
+        "err": "{\"error\":{\"message\":\"Free model capacity exhausted — retry shortly, or use a paid model (from $0.002"
+      },
+      "triple_pass": false,
+      "dual_pass": false
+    }
+  ],
+  "batch_total": 20,
+  "batch_ok": 16,
+  "batch_sec": 82.831,
+  "answers": [
+    {
+      "idx": 0,
+      "prompt": "把这句话压缩成不超过12个字的要点：全知信息池通过低优先级守护和热快照把记忆注入开销压到0.2毫秒以内。",
+      "ok": false,
+      "err": "all_cloud_channels_failed"
+    },
+    {
+      "idx": 1,
+      "prompt": "把下面文本分类为「算力/减负/账号/其他」之一，只输出类别：GitHub Actions公开仓库标准runner提供免费无限分钟。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 1310,
+      "reply": "算力"
+    },
+    {
+      "idx": 2,
+      "prompt": "把「批量采集与统计报表适合迁移到云端执行」翻译成英文，只给译文。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 2557,
+      "reply": "Batch data collection and statistical reporting are suitable for migration to cloud execution."
+    },
+    {
+      "idx": 3,
+      "prompt": "用一句不超过30字的话解释什么是单实例OS级字节锁。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 3108,
+      "reply": "以操作系统字节锁锁定文件，保证全系统仅一个程序实例。"
+    },
+    {
+      "idx": 4,
+      "prompt": "从这段中只提取数字：本机内存28GB，修复前可用1.03GB，修复后可用17.6GB，ffmpeg从507降到0。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 2455,
+      "reply": "28, 1.03, 17.6, 507, 0"
+    },
+    {
+      "idx": 5,
+      "prompt": "把「1/3 + 1/6」的结果写成最简分数，只给答案。",
+      "ok": true,
+      "channel": "kilo/nemotron35",
+      "ms": 2647,
+      "reply": "1/2"
+    },
+    {
+      "idx": 6,
+      "prompt": "列出3个适合上云执行的任务类型，每行一个，不超过6个字。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 2950,
+      "reply": "数据处理\n图像识别\n批量计算"
+    },
+    {
+      "idx": 7,
+      "prompt": "把下面的JSON补全缺失值并只输出JSON：{\"cpu\":39,\"free_gb\":10.6,\"ffmpeg\":}",
+      "ok": false,
+      "err": "all_cloud_channels_failed"
+    },
+    {
+      "idx": 8,
+      "prompt": "判断这句话是否属实，只回答是或否：Windows上进程退出后，msvcrt文件锁会由系统自动释放。",
+      "ok": true,
+      "channel": "kilo/nemotron35",
+      "ms": 6845,
+      "reply": "是"
+    },
+    {
+      "idx": 9,
+      "prompt": "把「云端跑完但本机没收到回执」改写成一句不超过20字的风险描述。",
+      "ok": false,
+      "err": "all_cloud_channels_failed"
+    },
+    {
+      "idx": 10,
+      "prompt": "给出2的10次方，只输出数字。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 1510,
+      "reply": "1024"
+    },
+    {
+      "idx": 11,
+      "prompt": "把「采集、转码、汇总」按适合上云的优先级排序，只输出用逗号分隔的原词。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 4586,
+      "reply": "转码,汇总,采集"
+    },
+    {
+      "idx": 12,
+      "prompt": "把「429 PROMOTION_MODEL_LIMIT_REACHED」翻译成中文技术含义，不超过15字。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 3008,
+      "reply": "429促销模型调用量超限"
+    },
+    {
+      "idx": 13,
+      "prompt": "将「信息池、守护、热快照」按启动先后顺序排列，只输出逗号分隔原词。",
+      "ok": false,
+      "err": "all_cloud_channels_failed"
+    },
+    {
+      "idx": 14,
+      "prompt": "计算 C(5,2) 的值，只输出数字。",
+      "ok": true,
+      "channel": "kilo/nemotron35",
+      "ms": 8129,
+      "reply": "10"
+    },
+    {
+      "idx": 15,
+      "prompt": "判断：匿名免Key API 是否适合传输账号凭据？只回答是或否。",
+      "ok": true,
+      "channel": "kilo/lfm-3-1.7b",
+      "ms": 3658,
+      "reply": "否"
+    },
+    {
+      "idx": 16,
+      "prompt": "把「减少上下文静态注入可省积分」改写成英文一句，只给译文。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 1906,
+      "reply": "Reducing static context injection can save credits."
+    },
+    {
+      "idx": 17,
+      "prompt": "从「CPU 39.6%，可用 15.10GB，ffmpeg 0，pythonw 45」中提取百分比，只输出数字。",
+      "ok": true,
+      "channel": "kilo/lfm-3-1.7b",
+      "ms": 2883,
+      "reply": "39.6"
+    },
+    {
+      "idx": 18,
+      "prompt": "把「采集/统计/转码/报告」按是否适合上云分成两类，只输出「上云：...；本机：...」。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 5132,
+      "reply": "上云：统计、转码、报告；本机：采集"
+    },
+    {
+      "idx": 19,
+      "prompt": "用不超过10个字概括：GitHub Contents API 相比 git push 的优势。",
+      "ok": true,
+      "channel": "kilo/kilo-auto",
+      "ms": 2424,
+      "reply": "无需本地仓库"
+    }
+  ],
+  "cpu_task": "sieve_eratosthenes_12M",
+  "prime_count": 788060,
+  "prime_sieve_sha16": "eee2c9617e59bc8e",
+  "compute_sec": 0.06,
+  "note": "v5 cloud proxy: cloud runner executes real user batch inference + CPU sieve with separate egress IP"
+}
