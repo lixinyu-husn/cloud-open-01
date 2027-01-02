@@ -475,6 +475,56 @@
    "max_age_sec": 7200,
    "discovered_automatically": true,
    "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:money-evolve-fuse",
+   "name": "全知赚钱递归自改进·云端融合 (1h)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "money-evolve-fuse.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:money-evolve-line-01",
+   "name": "全知赚钱递归自改进·分线 01 (20m)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "money-evolve-line-01.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:money-evolve-line-02",
+   "name": "全知赚钱递归自改进·分线 02 (20m)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "money-evolve-line-02.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:money-evolve-line-03",
+   "name": "全知赚钱递归自改进·分线 03 (20m)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "money-evolve-line-03.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
+  },
+  {
+   "id": "CLOUD:money-evolve-watchdog",
+   "name": "全知赚钱递归自改进·永生守望 (10m)",
+   "kind": "cloud_workflow",
+   "repo": "lixinyu-husn/ai-24x7-cloud-loop",
+   "workflow": "money-evolve-watchdog.yml",
+   "max_age_sec": 7200,
+   "discovered_automatically": true,
+   "source": "auto_24h_discovery"
   }
  ]
 }
