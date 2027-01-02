@@ -1,0 +1,27 @@
+{
+  "id": "free-compute-20270102-v3",
+  "status": "ok",
+  "started_at": "2027-01-02T07:49:21+00:00",
+  "finished_at": "2027-01-02T07:49:21+00:00",
+  "duration_sec": 0.09,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "RESULT.md",
+      "bytes": 813
+    },
+    {
+      "path": "job.py",
+      "bytes": 1562
+    }
+  ],
+  "stdout_tail": "FREE_COMPUTE_V3_CLOUD_OK 348513 24cf0309e9f1a1ba None / None\n",
+  "exit_code": 0
+}
