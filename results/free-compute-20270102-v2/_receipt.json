@@ -1,0 +1,27 @@
+{
+  "id": "free-compute-20270102-v2",
+  "status": "ok",
+  "started_at": "2027-01-02T07:12:23+00:00",
+  "finished_at": "2027-01-02T07:12:24+00:00",
+  "duration_sec": 0.13,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code"
+    ]
+  },
+  "files": [
+    {
+      "path": "RESULT.md",
+      "bytes": 837
+    },
+    {
+      "path": "job.py",
+      "bytes": 3098
+    }
+  ],
+  "stdout_tail": "FREE_COMPUTE_V2_CLOUD_OK 10 148933 ef2355736c73f560\n",
+  "exit_code": 0
+}
