@@ -1,0 +1,40 @@
+{
+  "id": "omni-pool-sync-v7",
+  "status": "ok",
+  "started_at": "2027-01-02T08:40:36+00:00",
+  "finished_at": "2027-01-02T08:40:37+00:00",
+  "duration_sec": 1.5,
+  "runner": "github-actions",
+  "runner_os": "posix",
+  "payload": {
+    "type": "python",
+    "keys": [
+      "code",
+      "files"
+    ]
+  },
+  "files": [
+    {
+      "path": "job.py",
+      "bytes": 4504
+    },
+    {
+      "path": "omni_cards.json",
+      "bytes": 538
+    },
+    {
+      "path": "pool_memory.sqlite",
+      "bytes": 17182720
+    },
+    {
+      "path": "pool_memory_v7_patch.gz",
+      "bytes": 3113781
+    },
+    {
+      "path": "pool_sync_v7.json",
+      "bytes": 572
+    }
+  ],
+  "stdout_tail": "DOWNLOADED 3143431 b49f1ad9d14ffaf6\nTABLES [('cards', 18949), ('feedback_log', 68), ('t', 0)]\nPOOL_CLOUD_SYNC_BLOCKED HTTP Error 403: Forbidden\n",
+  "exit_code": 0
+}

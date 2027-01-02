@@ -1,0 +1,26 @@
+{
+  "utc": "2027-01-02T08:40:36Z",
+  "before_cards": 18949,
+  "after_cards": 18951,
+  "old_gz_sha256": "b49f1ad9d14ffaf6ae7fe36212e3860d3dcf04dc3f386936585cd7a82e6b9501",
+  "new_gz_sha256": "5458e8242bc7a0856dce9128ee31ee8cd53388c1e1721b4ff258b18c8d5d74aa",
+  "old_bytes": 3143431,
+  "new_bytes": 3113781,
+  "token_present": true,
+  "cols": [
+    "uid",
+    "cat",
+    "form",
+    "channel",
+    "title",
+    "summary",
+    "insight",
+    "action",
+    "tags",
+    "salience",
+    "hits",
+    "feedback"
+  ],
+  "status": "blocked",
+  "error": "HTTP Error 403: Forbidden"
+}
